@@ -1,0 +1,832 @@
+TY  - JOUR
+TI  - Computer Science Education in ChatGPT Era: Experiences from an Experiment in a Programming Course for Novice Programmers.
+AB  - The use of large language models with chatbots like ChatGPT has become increasingly popular among students, especially in Computer Science education. However, significant debates exist in the education community on the role of ChatGPT in learning. Therefore, it is critical to understand the potential impact of ChatGPT on the learning, engagement, and overall success of students in classrooms. In this empirical study, we report on a controlled experiment with 182 participants in a first-year undergraduate course on object-oriented programming. Our differential study divided students into two groups, one using ChatGPT and the other not using it for practical programming assignments. The study results showed that the students' performance is not influenced by ChatGPT usage (no statistical significance between groups with a p-value of 0.730), nor are the grading results of practical assignments (p-value 0.760) and midterm exams (p-value 0.856). Our findings from the controlled experiment suggest that it is safe for novice programmers to use ChatGPT if specific measures and adjustments are adopted in the education process.
+AU  - Kosar, Tomaž, Dragana Ostoji?, Yu David Liu, and Marjan Mernik.
+PY  - 2024
+JO  - Mathematics (2227-7390)
+DO  - 10.3390/math12050629
+ER  - 
+
+TY  - JOUR
+TI  - Adoption and Impact of ChatGPT in Computer Science Education: A Case Study on a Database Administration Course.
+AB  - The irruption of GenAI such as ChatGPT has changed the educational landscape. Therefore, methodological guidelines and more empirical experiences are needed to better understand these tools and know how to use them to their fullest potential. This contribution presents an exploratory and correlational study conducted with 37 computer science students who used ChatGPT as a support tool to learn database administration. The article addresses three questions: The first one explores the degree of use of ChatGPT among computer science students to learn database administration, the second one explores the profile of students who get the most out of tools like ChatGPT to deal with database administration activities, and the third one explores how the utilization of ChatGPT can impact in academic performance. To empirically shed light on these questions the student's grades and a comprehensive questionnaire were employed as research instruments. The obtained results indicate that traditional learning resources, such as teacher's explanations and student's reports, were widely used and correlated positively with student's grades. The usage and perceived utility of ChatGPT were moderate, but positive correlations between students' grades and ChatGPT usage were found. Indeed, a significantly higher use of this tool was identified among the group of outstanding students. This indicate that high-performing students are the ones who are using ChatGPT the most. So, a new digital trench could be rising between these students and those with a lower degree of fundamentals and worse prompting skills, who may not take advantage of all the ChatGPT possibilities.
+AU  - López-Fernández, Daniel, and Ricardo Vergaz.
+PY  - 2024
+JO  - AI
+DO  - 10.3390/ai5040114
+ER  - 
+
+TY  - JOUR
+TI  - Harnessing Generative Artificial Intelligence for Digital Literacy Innovation: A Comparative Study between Early Childhood Education and Computer Science Undergraduates.
+AB  - The recent surge of generative artificial intelligence (AI) in higher education presents a fascinating landscape of opportunities and challenges. AI has the potential to personalize education and create more engaging learning experiences. However, the effectiveness of AI interventions relies on well-considered implementation strategies. The impact of AI platforms in education is largely determined by the particular learning environment and the distinct needs of each student. Consequently, investigating the attitudes of future educators towards this technology is becoming a critical area of research. This study explores the impact of generative AI platforms on students' learning performance, experience, and satisfaction within higher education. It specifically focuses on students' experiences with varying levels of technological proficiency. A comparative study was conducted with two groups from different academic contexts undergoing the same experimental condition to design, develop, and implement instructional design projects using various AI platforms to produce multimedia content tailored to their respective subjects. Undergraduates from two disciplinesâ€”Early Childhood Education (n = 32) and Computer Science (n = 34)â€”participated in this study, which examined the integration of generative AI platforms into educational content implementation. Results indicate that both groups demonstrated similar learning performance in designing, developing, and implementing instructional design projects. Regarding user experience, the general outcomes were similar across both groups; however, Early Childhood Education students rated the usefulness of AI multimedia platforms significantly higher. Conversely, Computer Science students reported a slightly higher comfort level with these tools. In terms of overall satisfaction, Early Childhood Education students expressed greater satisfaction with AI software than their counterparts, acknowledging its importance for their future careers. This study contributes to the understanding of how AI platforms affect students from diverse backgrounds, bridging a gap in the knowledge of user experience and learning outcomes. Furthermore, by exploring best practices for integrating AI into educational contexts, it provides valuable insights for educators and scholars seeking to optimize the potential of AI to enhance educational outcomes.
+AU  - Kazanidis, Ioannis
+AU  - Pellas, Nikolaos
+PY  - 2024
+JO  - AI
+DO  - 10.3390/ai5030068
+ER  - 
+
+TY  - JOUR
+TI  - Improving students' learning performance and summarization ability through a Generative AI-enabled Chatbot.
+AB  - Previous studies have demonstrated that summarization activities effectively enhance students' reading comprehension and learning performance. With the ongoing surge in the application of artificial intelligence in education, this study introduces a chatbot with generative artificial intelligence (GenAI) to assist students in reviewing Python programming concepts by refining the summary after class. Consequently, this study aims to assess the efficacy of the proposed a GenAI-enabled chatbot in enhancing the summarization ability and learning performance of novice programmers in college. Experimental results reveal that, the GenAIenabled chatbot not only significantly improves students' programming coding performance but also significantly improves their summarization ability. It is noteworthy that students' summarization proficiency is not only elevated from the outset but also consistently progresses until the end. This study also identified that understanding the Python programming concepts of input/output operations and lists serves as predictors for learning performance in programming concept and coding, respectively. This emphasizes the significance of fundamental programming concept and a nuanced understanding of advanced data types in programming learning.
+AU  - Huang, Anna Y. Q.
+AU  - Chien-Chang Lin
+AU  - Sheng-Yi Su
+AU  - Ruo-Xuan Yen
+AU  - Yang, Stephen J. H.
+PY  - 2025
+JO  - Educational Technology &amp
+DO  - 186407757
+ER  - 
+
+TY  - JOUR
+TI  - The impact of GenAI?enabled coding hints on students' programming performance and cognitive load in an SRL?based Python course.
+AB  - Programming education often imposes a high cognitive burden on novice programmers, requiring them to master syntax, logic, and problemâ€solving while simultaneously managing debugging tasks. Prior knowledge is a critical factor influencing programming learning performance. A lack of foundational knowledge limits students' selfâ€regulated learning (SRL) abilities, resulting in a performance gap between students with high and low levels of prior knowledge. To address this problem, this study developed CodeFlow Assistant (CFA), a specifically developed generative artificial intelligence (GenAI) tool that provides four levels of scaffolding guidance (flowcharts, cloze coding, basic coding solutions, and advanced coding solutions) to support novice programmers in mastering skills ranging from foundational understanding to advanced application. Through a controlled experiment comparing SRLâ€based, teaching assistant (TA)â€assisted programming (SRLPâ€TA) and SRLâ€based, CFAâ€assisted programming (SRLPâ€CFA), this study evaluated the effect of CFA on coding performance, cognitive loads, and SRL abilities among novice programming students. The results indicated that compared with the SRLPâ€TA group, the SRLPâ€CFA group achieved statistically significantly higher coding scores but showed comparable improvements in understanding programming concepts. Moreover, CFA reduced intrinsic and extraneous cognitive loads while enhancing germane load, fostering deeper knowledge integration and engagement. These findings highlight the role of CFA in enhancing coding performance, particularly in translating conceptual understanding into practice. This tool also statistically significantly improved SRL abilities, such as intrinsic goal orientation, task value, and metacognitive selfâ€regulation.
+AU  - Huang, Anna YQ, Cheng?Yan Lin, Sheng?Yi Su, and Stephen JH Yang.
+PY  - 2025
+JO  - British Journal of Educational Technology
+DO  - 10.1111/bjet.13589
+ER  - 
+
+TY  - JOUR
+TI  - Generative Artificial Intelligence Supported Programming Learning: Learning Effectiveness and Core Competence.
+AB  - The programming curriculum is crucial in today's digital age, but a common issue is its focus on technical training while neglecting essential skills enhancement. Teachers lack structured and practical guidance on instructional methods, and the wide range of students' foundational abilities makes it difficult to cater to personalized learning needs. The advent of Generative Artificial Intelligence (GAI) technology has brought significant changes to education, with its personalized dialogue features offering effective technical support to address these challenges in programming education. This study develops a GAI-supported programming learning approach, applied in a programming course at a vocational school in China, to investigate the effects of various learning approaches on students' learning outcomes, motivation, self-efficacy, and 5C competencies among different learning styles. The study involved 46 learners in the experimental group using GAI-assisted learning and 46 in the control group using traditional methods. Results showed that the experimental group significantly outperformed the control group in learning outcomes, motivation, self-efficacy, and 5C competencies. Moreover, students with a diverging learning style in the experimental group showed notably higher motivation than others. Additionally, creativity levels among students with diverging and assimilating learning styles in the experimental group were substantially greater than those in the control group.
+AU  - Li, Hao-Jun
+AU  - Huang, Qin-Ru
+AU  - Wen, Li-Peng
+AU  - Chen, Wei
+AU  - Xu, Zhuo-Zhuo
+PY  - 2025
+JO  - SAGE Open
+DO  - 10.1177/21582440251377986
+ER  - 
+
+TY  - JOUR
+TI  - Application of large language models in engineering education: A case study of system modeling and simulation courses.
+AB  - In modern engineering education, the application of digital technologies has significantly improved teaching effectiveness and student learning experiences. This study explores the innovative use of large language models (LLMs) in system modeling and simulation courses. Specifically, LLMs were applied to assist in MATLAB programming tasks, allowing students to learn MATLAB commands and programming techniques more conveniently. Additionally, interactions with LLMs guided students in acquiring cross-disciplinary knowledge related to modeling and simulation. In the context of system modeling and control problems, LLMs were utilized to aid in mathematical logic analysis and reasoning by providing potential solutions. These measures have demonstrated that studentsâ€™ understanding and mastery of complex concepts were improved, and their interest and initiative in learning were stimulated. This paper summarizes the experiences of integrating LLMs in teaching, discusses their potential advantages and challenges in engineering education, and highlights the importance of incorporating digital technologies, particularly large language models, to support educational innovation.
+AU  - Liu, Chao
+AU  - Yang, Shengyi
+PY  - 2024
+JO  - International Journal of Mechanical Engineering Education
+DO  - 10.1177/03064190241272728
+ER  - 
+
+TY  - JOUR
+TI  - Assessing student perceptions and use of instructor versus AIâ€generated feedback.
+AB  - Despite the growing research interest in the use of large language models for feedback provision, it still remains unknown how students perceive and use AIâ€generated feedback compared to instructor feedback in authentic settings. To address this gap, this study compared instructor and AIâ€generated feedback in a Java programming course through an experimental research design where students were randomly assigned to either condition. Both feedback providers used the same assessment rubric, and students were asked to improve their work based on the feedback. The feedback perceptions scale and students' laboratory assignment scores were compared in both conditions. Results showed that students perceived instructor feedback as significantly more useful than AI feedback. While instructor feedback was also perceived as more fair, developmental and encouraging, these differences were not statistically significant. Importantly, students receiving instructor feedback showed significantly greater improvements in their lab scores compared to those receiving AI feedback, even after controlling for their initial knowledge levels. Based on the findings, we posit that AI models potentially need to be trained on data specific to educational contexts and hybrid feedback models that combine AI's and instructors' strengths should be considered for effective feedback practices. Practitioner notesWhat is already known about this topicFeedback is crucial for student learning in programming education.Providing detailed personalised feedback is challenging for instructors.AIâ€powered solutions like ChatGPT can be effective in feedback provision.Existing research is limited and shows mixed results about AIâ€generated feedback.What this paper addsThe effectiveness of AIâ€generated feedback was compared to instructor feedback.Both feedback types received positive perceptions, but instructor feedback was seen as more useful.Instructor feedback led to greater score improvements in the programming task.Implications for practice and/or policyAI should not be the sole source of feedback, as human expertise is crucial.AI models should be trained on contextâ€specific data to improve feedback actionability.Hybrid feedback models should be considered for a scalable and effective approach.
+AU  - Er, Erkan, Gökhan Akçap?nar, Alper Bayaz?t, Omid Noroozi, and Seyyed Kazem Banihashem.
+PY  - 2025
+JO  - British Journal of Educational Technology
+DO  - 10.1111/bjet.13558
+ER  - 
+
+TY  - JOUR
+TI  - Personalized Intervention based on the Early Prediction of At-risk Students to Improve Their Learning Performance.
+AB  - To improve students' learning performance through review learning activities, we developed a personalized intervention tutoring approach that leverages learning analysis based on artificial intelligence. The proposed intervention first uses text-processing artificial intelligence technologies, namely bidirectional encoder representations from transformers and generative pretrained transformer-2, to automatically generate Python programming remedial materials; subsequently, learning performance prediction models constructed using various machine learning methods are used to determine students' learning type, enabling the automatic generation of personalized remedial materials. The participants in this study were 78 students from a university in northern Taiwan enrolled in an 8-week Python course. Students in the experimental (n = 36) and control (n = 42) groups engaged in the same programming learning activities during the first 5 weeks of the course, and they completed a pretest of programming knowledge in Week 6. For the review activity in Week 7, the 36 students in the experimental group received personalized intervention, whereas those in the control group received traditional class tutoring. We examined the effect of the self-regulated learning and personalized intervention on the learning performance of students. Compared with the traditional class tutoring, the personalized intervention review activity not only helped students obtain higher learning performance but also prompted greater improvements in the following learning strategies: rehearsal, critical thinking, metacognitive self-regulation, effort regulation, and peer learning. We also observed that students' rehearsal and help-seeking learning strategies indirectly affected learning performance through students' note-taking in the provided e-book.
+AU  - Huang, Anna Y. Q.
+AU  - Jei Wei Chang
+AU  - Yang, Albert C. M.
+AU  - Hiroaki Ogata
+AU  - Shun Ting Li
+AU  - Ruo Xuan Yen
+AU  - Yang, Stephen J. H.
+PY  - 2023
+JO  - Educational Technology &amp
+DO  - 172897647
+ER  - 
+
+TY  - JOUR
+TI  - How Self-Regulated Learning Is Affected by Feedback Based on Large Language Models: Data-Driven Sustainable Development in Computer Programming Learning
+AB  - Self-regulated learning (SRL) is a sustainable development skill that involves learners actively monitoring and adjusting their learning processes, which is essential for lifelong learning. Learning feedback plays a crucial role in SRL by aiding in self-observation and self-judgment. In this context, large language models (LLMs), with their ability to use human language and continuously interact with learners, not only provide personalized feedback but also offer a data-driven approach to sustainable development in education. By leveraging real-time data, LLMs have the potential to deliver more effective and interactive feedback that enhances both individual learning experiences and scalable, long-term educational strategies. Therefore, this study utilized a quasi-experimental design to examine the effects of LLM-based feedback on learners' SRL, aiming to explore how this data-driven application could support learners' sustainable development in computer programming learning. The findings indicate that LLM-based feedback significantly improves learners' SRL by providing tailored, interactive support that enhances motivation and metacognitive strategies. Additionally, learners receiving LLM-based feedback demonstrated better academic performance, suggesting that these models can effectively support learners' sustainable development in computer programming learning. However, the study acknowledges limitations, including the short experimental period and the initial unfamiliarity with LLM tools, which may have influenced the results. Future research should focus on refining LLM integration, exploring the impact of different feedback types, and extending the application of these tools to other educational contexts.
+AU  - Sun, D
+AU  - Xu, PF
+AU  - Zhang, J
+AU  - Liu, RQ
+PY  - 2025
+JO  - ELECTRONICS
+DO  - 10.3390/electronics14010194
+ER  - 
+
+TY  - JOUR
+TI  - The Impact of Large Language Models on Programming Education and Student Learning Outcomes
+AB  - Recent advancements in Large Language Models (LLMs) like ChatGPT and Copilot have led to their integration into various educational domains, including software development education. Regular use of LLMs in the learning process is still not well-researched; thus, this paper intends to fill this gap. The paper explores the nuanced impact of informal LLM usage on undergraduate students' learning outcomes in software development education, focusing on React applications. We carefully designed an experiment involving thirty-two participants over ten weeks where we examined unrestricted but not specifically encouraged LLM use and their correlation with student performance. Our results reveal a significant negative correlation between increased LLM reliance for critical thinking-intensive tasks such as code generation and debugging and lower final grades. Furthermore, a downward trend in final grades is observed with increased average LLM use across all tasks. However, the correlation between the use of LLMs for seeking additional explanations and final grades was not as strong, indicating that LLMs may serve better as a supplementary learning tool. These findings highlight the importance of balancing LLM integration with the cultivation of independent problem-solving skills in programming education.
+AU  - Jost, G
+AU  - Taneski, V
+AU  - Karakatic, S
+PY  - 2024
+JO  - APPLIED SCIENCES-BASEL
+DO  - 10.3390/app14104115
+ER  - 
+
+TY  - JOUR
+TI  - Generative Artificial Intelligence in Computer Programming: Does It Enhance Learning, Motivation, and the Learning Environment?
+AB  - Generative artificial intelligence (GenAI) is emerging as a transformative technology in higher education, particularly in programming instruction. However, its impact on learning, motivation, and the educational environment must still be fully understood. This study aims to determine the capacity of GenAI to generate effective computer programming learning in STEM university students, comparing it with active learning methods based on video. An experiment was conducted with 40 computer engineering students divided into two groups: one using GenAI (Google Gemini 1.5) and another employing educational videos. Pre- and post-tests of knowledge and the Intrinsic Motivation Inventory (IMI) were applied to evaluate learning, intrinsic motivation, and the learning environment. No significant differences in learning were found between the groups. However, GenAI significantly increased perceived autonomy and reduced perceived effort and pressure, while video-based learning significantly improved perceived competence. These findings suggest that both methods seem to motivate in diverse ways and that they could complement each other in an integrated teaching approach, offering new perspectives for designing programming learning environments in higher education.
+AU  - Cubillos, C
+AU  - Mellado, R
+AU  - Cabrera-Paniagua, D
+AU  - Urra, E
+PY  - 2025
+JO  - IEEE ACCESS
+DO  - 10.1109/ACCESS.2025.3532883
+ER  - 
+
+TY  - JOUR
+TI  - Guiding Students in Using LLMs in Supported Learning Environments: Effects on Interaction Dynamics, Learner Performance, Confidence, and Trust
+AB  - Personalized chatbot-based teaching assistants can be crucial in addressing increasing classroom sizes, especially where direct teacher presence is limited. Large language models (LLMs) offer a promising avenue, with increasing research exploring their educational utility. However, the challenge lies not only in establishing the efficacy of LLMs but also in discerning the nuances of interaction between learners and these models, which impact learners' engagement and results. We conducted a formative study in an undergraduate computer science classroom (N=145) and a controlled experiment on Prolific (N=356) to explore the impact of four pedagogically informed guidance strategies on the learners' performance, confidence and trust in LLMs. Direct LLM answers marginally improved performance, while refining student solutions fostered trust. Structured guidance reduced random queries as well as instances of students copy-pasting assignment questions to the LLM. Our work highlights the role that teachers can play in shaping LLM-supported learning environments.
+AU  - Kumar, H
+AU  - Musabirov, I
+AU  - Reza, M
+AU  - Shi, JK
+AU  - Wang, XY
+AU  - Williams, JJ
+AU  - Kuzminykh, A
+AU  - Liut, M
+PY  - 2024
+JO  - PROCEEDINGS OF THE ACM ON HUMAN COMPUTER INTERACTION
+DO  - 10.1145/3687038
+ER  - 
+
+TY  - JOUR
+TI  - ChatGPT in Computer Science Education: A Case Study on a Database Administration Course
+AB  - GenAI tools like ChatGPT have changed the educational landscape, and empirical experiences are needed to better understand how to use them to their fullest potential. This article empirically explores the usage of ChatGPT 3.5 in database administration education through a case study conducted with 40 computer science students. Specifically, it inspects how widespread the use of ChatGPT is and students' perceptions of this tool, how prior knowledge on a topic affects the use of ChatGPT, and the relationship between the usage of ChatGPT and success in solving practical problems. The student's grades in a computer practical exam, a set of theoretical tests to assess progression in knowledge acquisition, and a comprehensive questionnaire are employed as research instruments. The obtained results indicate that students use ChatGPT moderately but more frequently than traditional internet learning resources such as official documentation, Stack Overflow or googling. However, the usage is uneven among students, and those who end up getting better grades use ChatGPT more. Beyond prompting skills, one of the elements that is key to the students' productive use of this tool is their prior knowledge about database administration. This article concludes that ChatGPT is an excellent educational instrument in the context of database administration and that in order to use it properly, it is necessary for students to have good prompting skills as well as a sound theoretical basis. Training students in the use of GenAI tools like ChatGPT, for example, with a guided practice strategy where prompting and conducted step-by-step practice are employed is key to prevent the appearance of new digital trenches.
+AU  - López-Fernández, Daniel, and Ricardo Vergaz.
+PY  - 2025
+JO  - APPLIED SCIENCES-BASEL
+DO  - 10.3390/app15020985
+ER  - 
+
+TY  - JOUR
+TI  - Analysis of Learning Behaviors and Outcomes for Students with Different Knowledge Levels: A Case Study of Intelligent Tutoring System for Coding and Learning (ITS-CAL)
+AB  - With the rapid development of generative AI technology, programming learning aids have become essential resources for enhancing students' programming capabilities. This study developed an intelligent tutoring system, ITS-CAL, powered by a large language model (LLM) to provide students with immediate and hierarchical learning feedback, particularly in scenarios with limited class time and large student populations. The system helps students overcome challenges encountered during the learning process. A mixed-method approach, combining quantitative and qualitative analyses, was employed to investigate the usage patterns of the system's three primary functions-Hint, Debug, and User-defined Question-and their impact on learning outcomes among students with varying knowledge levels. The results indicated that students with high knowledge levels tended to use the Hint and User-defined Question functions moderately, while those with lower knowledge levels heavily relied on the Hint function but did not achieve significant improvements in learning outcomes. Overall, students who used ITS-CAL in moderation achieved the highest pass rate (72.22%), whereas excessive reliance on ITS-CAL appeared to diminish independent problem-solving abilities. Additionally, students generally provided positive feedback on the system's convenience and its role as a learning aid. However, they highlighted areas for improvement, particularly in the Debug function and the quality of Hint content. This study contributes to the field by demonstrating the application potential of LLMs in programming education and offering valuable empirical insights for designing future programming learning assistance systems.
+AU  - Lai, CH
+AU  - Lin, CY
+PY  - 2025
+JO  - APPLIED SCIENCES-BASEL
+DO  - 10.3390/app15041922
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating the Impact of ChatGPT on Programming Learning Outcomes in a Big Data Course
+AB  - Recent advances in Generative Artificial Intelligence are leading to major changes in education, both in the way educators teach and in the way students learn. For example, Generative Artificial Intelligence (GenAI) chatbots, such as ChatGPT, can help students by assisting them in problem solving or supporting them in code development tasks. This article aims precisely to explore the effect of ChatGPT in supporting students with different levels of programming experience in a course on Big Data. A Big Data challenge was carried out during one of the sessions with 31 students from different backgrounds. Overall, the students were able to solve the challenge, and the results of the pre- and post-tests indicate that the students improved their grades, i.e. they learned to solve the programming exercise. This quasi-experimental study shows that ChatGPT can be a valuable tool as an assistant in the field of data science and programming for students learning to program (even for the first time), whether they come from engineering programs or other completely different disciplines. It is important not to forget the role of the professor in guiding the students towards the correct use of these GenAI tools.
+AU  - Callejo, P
+AU  - Alario-Hoyos, C
+AU  - Delgado-Kloos, C
+PY  - 2024
+JO  - INTERNATIONAL JOURNAL OF ENGINEERING EDUCATION
+ER  - 
+
+TY  - JOUR
+TI  - AI-Assisted Academic Writing: A Comparative Study of Student-Crafted and ChatGPT-Enhanced Critiques in Ubiquitous Computing
+AB  - This study examines the impact of Large Language Models (LLMs), such as ChatGPT, on the development of academic critique skills among fourth-year Computer Science undergraduates enrolled in a Ubiquitous Computing course. The research systematically evaluates the differences between student-authored critiques and those revised with the aid of ChatGPT, utilizing established readability metrics such as the Flesch-Kincaid Grade Level, Flesch Reading Ease, and Gunning Fog Index. The findings highlight the potential of AI to enhance readability and analytical depth, while also revealing challenges related to dependency, academic integrity, and algorithmic bias. These results extend implications across learning sciences, pedagogy, and educational technology, providing actionable insights into leveraging AI to augment traditional learning methods and enhance critical thinking and personalized education.
+AU  - Sykes, E
+PY  - 2024
+JO  - INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS
+ER  - 
+
+TY  - JOUR
+TI  - Impact of AI-agent-supported collaborative learning on the learning outcomes of University programming courses
+AB  - With the rapid development of artificial intelligence technology in the field of education, AI-Agents have shown tremendous potential in collaborative learning. However, traditional Computer-Supported Collaborative Learning (CSCL) methods still have limitations in addressing the unique demands of programming education. This study proposes an innovative AI-Agent-supported Collaborative Learning (AI-CL) approach, aimed at enhancing students' programming learning experience and effectiveness through intelligent assistance from AI-Agents. The research developed an AI-Agent system based on large language models and employed a quasi-experimental design to investigate the effects of the AI-CL method on students' learning achievement, self-efficacy, cognitive load, and learning interest. The experiment was conducted at a university in Shanghai, recruiting 45 undergraduate students who were randomly assigned to the AI-CL experimental group (n = 24) and the CSCL control group (n = 21). The experimental context was set in an ACM programming competition teaching environment, lasting for 6 weeks with 70-min sessions each week. Results showed that the AI-CL group significantly outperformed the CSCL group in learning achievement, self-efficacy, and learning interest. Regarding cognitive load, the AI-CL group demonstrated significantly lower mental effort compared to the CSCL group, while there was no significant difference in mental load. These findings not only provide new theoretical perspectives for the application of cognitive load theory and self-efficacy theory in AI-assisted learning environments but also offer strong practical guidance for higher education institutions to introduce AI-Agent-assisted collaborative learning models in programming courses.
+AU  - Wang, HM
+AU  - Wang, CL
+AU  - Chen, Z
+AU  - Liu, F
+AU  - Bao, CJ
+AU  - Xu, XL
+PY  - 2025
+JO  - EDUCATION AND INFORMATION TECHNOLOGIES
+DO  - 10.1007/s10639-025-13487-8
+ER  - 
+
+TY  - JOUR
+TI  - Does generative AI help in learning programming: Students' perceptions, reported use and relation to performance
+AB  - In 2022, the release of ChatGPT marked a significant advancement in the use of Artificial Intelligence (AI) chatbots, particularly impacting fields like computer science and education. The ability to generate code snippets using AI chatbots has introduced new opportunities and challenges in teaching programming. However, there is limited agreement on how students integrate them into their learning processes. This study aims to explore how students utilize AI chatbots in the "Object-Oriented Programming" course and examine the relationship between chatbot usage and academic performance. To address this, 231 students completed a survey assessing the frequency and manner of chatbot usage. Descriptive statistical methods were employed to analyze usage and perceptions, while Spearman's correlation was used to investigate the connection between chatbot usage and course performance. Results indicated that students primarily relied on AI chatbots for programming tasks. Interestingly, students' performance negatively correlates with the reported frequency of using these tools. These findings provide valuable insights for programming educators, offering a better understanding of students' perceptions and use of AI chatbots. This knowledge can inform strategies for integrating these tools effectively into computer science education.
+AU  - Lepp, M
+AU  - Kaimre, J
+PY  - 2025
+JO  - COMPUTERS IN HUMAN BEHAVIOR REPORTS
+DO  - 10.1016/j.chbr.2025.100642
+ER  - 
+
+TY  - JOUR
+TI  - Exploring undergraduates' computational thinking and human-computer interaction patterns in generative progressive prompt-assisted programming learning
+AB  - Programming education is burgeoning, but it encounters hurdles in implementing thinking-based intelligence instruction. The emergence of generative artificial intelligence, through the utilization of prompt engineering, not only provides meticulous feedback but also significantly elevates the quality and efficiency of human-computer interaction (HCI), thereby nurturing computational thinking (CT). This study aimed to reveal the developmental characteristics of CT and the "black box" of the HCI process through learning analytics methods (i.e., microgenetic analysis, lag sequential analysis, cluster analysis, paired t-tests). 44 college students participated in progressive prompt-assisted programming learning. The results indicated that generative progressive prompts significantly improved students' CT and its sub-dimensions (i.e., creativity, problem-solving, algorithmic thinking, critical thinking, and cooperativity). Moreover, algorithmic thinking was identified as the core skill in CT development. Additionally, regarding students' HCI patterns, students with low-level CT focused on more superficial interaction patterns, such as guided and exploratory behaviors, while students with high-level CT concentrated on more in-depth interaction patterns, including debating and summarizing behaviors. Based on our findings, educators in programming should incorporate generative prompts and tailor strategies to accommodate diverse HCI patterns among students with varying CT levels.
+AU  - Gong, X
+AU  - Xu, WQ
+AU  - Qiao, AL
+PY  - 2025
+JO  - INTERNATIONAL JOURNAL OF EDUCATIONAL TECHNOLOGY IN HIGHER EDUCATION
+DO  - 10.1186/s41239-025-00552-y
+ER  - 
+
+TY  - JOUR
+TI  - Leveraging ChatGPT for personalized reflective learning in programming education: effects on self-efficacy, higher-order thinking, and project implementation skills
+AB  - Reflective learning is crucial in programming education, fostering critical thinking and problem-solving skills. However, traditional guided reflection often falls short in addressing individual challenges and providing personalized feedback. Recent studies exploring large language models like ChatGPT for personalized feedback have primarily focused on immediate solutions, potentially hindering the development of higher-order thinking skills (HOTS). This study investigates the efficacy of ChatGPT-generated personalized feedback reflective reports on undergraduate programming students' self-efficacy, HOTS, and project implementation skills. Using a quasi-experimental design, 79 students in a Python programming course were divided into experimental and control groups over two semesters. The experimental group received ChatGPT-generated reports based on their error codes, while the control group engaged in traditional guided reflection. Results showed that the ChatGPT-facilitated approach significantly enhanced students' self-efficacy in logical thinking, algorithm design, and debugging. Moreover, students demonstrated improved critical thinking and problem-solving skills. The experimental group also produced more logical, useful, and well-crafted projects, as evaluated using the Creative Product Analysis Matrix (CPAM). This research underscores the potential of AI-supported personalized feedback in enhancing reflective learning practices and HOTS development in undergraduate programming education. It offers valuable insights for educators and researchers in higher education contexts, potentially transforming how universities prepare students for the challenges of the digital age and contributing to the development of a more skilled and adaptable workforce.
+AU  - Lee, HY
+AU  - Chen, PH
+AU  - Lin, CJ
+AU  - Huang, YM
+AU  - Wu, TT
+PY  - 2025
+JO  - EDUCATION AND INFORMATION TECHNOLOGIES
+DO  - 10.1007/s10639-025-13733-z
+ER  - 
+
+TY  - JOUR
+TI  - Can Generative Artificial Intelligence Outperform Self-Instructional Learning in Computer Programming?: Impact on Motivation and Knowledge Acquisition
+AB  - Generative artificial intelligence tools, such as Microsoft Copilot, are transforming the teaching of programming by providing real-time feedback and personalized assistance; however, their impact on learning, motivation, and cognitive absorption remains underexplored, particularly in university settings. This study evaluates the effectiveness of Microsoft Copilot compared to instructional videos in teaching web programming in PHP, implementing a quasi-experimental design with 71 industrial engineering students in Chile, divided into two groups: one using Microsoft Copilot and the other following instructional videos, with pre- and post-tests applied to measure knowledge acquisition while surveys based on the Hedonic-Motivation System Adoption Model (HMSAM) assessed cognitive absorption (enjoyment, control, immersion, curiosity) and technology acceptance (perceived usefulness, ease of use, and intention to adopt). The results show that, while both methods improved learning, students who used instructional videos achieved greater knowledge gains, higher levels of curiosity, and a stronger intention to continue using the technique, suggesting that instructional videos, by providing structured explanations and reducing cognitive load, may be more effective in the early stages of programming learning. In contrast, AI tools could be more beneficial in advanced stages where students require adaptive feedback, providing empirical evidence on the comparative effectiveness of AI-based and video-based instruction in teaching programming and highlighting the importance of balancing structured learning with AI-driven interactivity, with the recommendation that educators integrate both approaches to optimize the learning experience, using videos for initial instruction and AI tools for personalized support.
+AU  - Mellado, R
+AU  - Cubillos, C
+PY  - 2025
+JO  - APPLIED SCIENCES-BASEL
+DO  - 10.3390/app15115867
+ER  - 
+
+TY  - JOUR
+TI  - Programming education with ChatGPT: outcomes for beginners and intermediate students
+AB  - Artificial Intelligence (AI) has rapidly emerged as a powerful tool with the potential to enhance learning environments. However, effective use of new technologies in education requires a good understanding of the technology and good design for its use. Generative AI such as ChatGPT requires particularly well-designed instructions due to its ease of use in asking and answering questions using natural language. This study investigates the effectiveness of ChatGPT in assisting the learning process of university students enrolled in Python programming courses. The primary question addressed is how differently the use of ChatGPT affects two groups at different levels of programming proficiency-beginners and intermediate. The study compares the impact of ChatGPT on academic performance between these two groups. The results show that for beginners, ChatGPT did not significantly contribute to improved learning outcomes. In addition, a survey was conducted to explore students'perceptions of the benefits and challenges of using ChatGPT, which revealed differences in responses between the two groups of learners. This research provides valuable insights into the potential applications of AI tools in educational settings, particularly in the context of programming education.
+AU  - Suh, J
+AU  - Lee, K
+AU  - Lee, J
+PY  - 2025
+JO  - EDUCATION AND INFORMATION TECHNOLOGIES
+DO  - 10.1007/s10639-025-13542-4
+ER  - 
+
+TY  - JOUR
+TI  - Scaffolding Computational Thinking With ChatGPT
+AB  - ChatGPT has received considerable attention in education, particularly in programming education because of its capabilities in automated code generation and program repairing and scoring. However, few empirical studies have investigated the use of ChatGPT to customize a learning system for scaffolding students' computational thinking. Therefore, this article proposes an intelligent programming scaffolding system using ChatGPT following the theoretical framework of computational thinking and scaffolding. A mixed-method study was conducted to investigate the affordance of the scaffolding system using ChatGPT, and the findings show that most students had positive attitudes about the proposed system, and it was effective in improving their computational thinking generally but not their problem-solving skills. Therefore, more scaffolding strategies are discussed with the aim of improving student computational thinking, especially regarding problem-solving skills. The findings of this study are expected to guide future designs of generative artificial intelligence tools embedded in intelligent learning systems to foster students' computational thinking and programming learning.
+AU  - Liao, J
+AU  - Zhong, LR
+AU  - Zhe, L
+AU  - Xu, HD
+AU  - Liu, M
+AU  - Xie, T
+PY  - 2024
+JO  - IEEE TRANSACTIONS ON LEARNING TECHNOLOGIES
+DO  - 10.1109/TLT.2024.3392896
+ER  - 
+
+TY  - JOUR
+TI  - ChatGPT-enhanced self-regulated learning in programming education: impacts on motivation, self-efficacy, and learning outcomes
+AB  - ChatGPT shows potential for enhancing self-regulated learning (SRL) in education. This study examined its role in programming instruction through a seven-week intervention with 83 sophomores. Students were assigned to a control group receiving traditional instruction (N = 27), an experimental group using ChatGPT (N = 30), or a group combining ChatGPT with SRL strategies (N = 26). Two-way ANCOVA results indicate that ChatGPT-supported groups reported higher motivation (p < .05, eta(2)= .052) and engagement (p < .01, eta(2) = .117) than the control group. Integrating SRL further improved self-efficacy (p < .001, eta(2 )= .152) and motivation (p < .01, eta(2) = .094). However, no significant differences emerged in programming knowledge acquisition (p = .79), suggesting limitations of AI-based support for conceptual mastery. Possible explanations include the need for more interactive and scaffolded activities to promote in-depth learning. A gender imbalance (66 males, 17 females) also limits the generalizability of findings. Future research may investigate structured learning activities and qualitative approaches to better capture learners experiences. Overall, this study highlights the value of ChatGPT and SRL in promoting motivation, engagement, and self-efficacy while underscoring the challenges of advancing programming knowledge.
+AU  - Wang, ZL
+AU  - Zou, D
+AU  - Zhang, RF
+AU  - Lee, LK
+AU  - Xie, HR
+AU  - Wang, FL
+PY  - 2025
+JO  - INTERACTIVE LEARNING ENVIRONMENTS
+DO  - 10.1080/10494820.2025.2559919
+ER  - 
+
+TY  - JOUR
+TI  - AI in the classroom: Exploring students' interaction with ChatGPT in programming learning
+AB  - As being more prevalent in educational settings, understanding the impact of artificial intelligence tools on student behaviors and interactions has become crucial. In this regard, this study investigates the dynamic interactions between students and ChatGPT in programming learning, focusing on how different instructional interventions influence their learning and AI-interaction. Conducted over three sessions, students were allowed to use ChatGPT to complete programming tasks. The first session had no guidance, the second included hands-on training in prompt writing and effective ChatGPT use, and the third provided a lab guide with sample prompts. After each session, students took a post-test on the activity's subject. Analyzing students' prompting behaviors, five AI interaction profiles were identified: AI-Reliant Code Generators, AI-Reliant Code Generator & Refiners, AI-Collaborative Coders, AI-Assisted Code Refiners, and AI-Independent Coders. These profiles were examined to understand their evolution across interventions and their relationship with students' learning performance. Findings revealed significant changes in profile distribution across interventions, and a notable difference between students' post-test scores and their AI interaction profiles. Besides, training in prompting skills and effective use of AI significantly impacted students' interactions with AI. These insights can contribute to the knowledge of integrating generative AI tools in education, highlighting how AI can enhance teaching practices. Understanding student-AI interaction dynamics can allow educators to tailor instructional strategies for optimal learning. This study also underscores the importance of guidance on effective AI use and prompting skills, which can lead students to use AI more meaningfully for their learning.
+AU  - Güner, Hacer, and Erkan Er.
+PY  - 2025
+JO  - EDUCATION AND INFORMATION TECHNOLOGIES
+DO  - 10.1007/s10639-025-13337-7
+ER  - 
+
+TY  - JOUR
+TI  - Using ChatGPT in Teaching Computer Programming and Studying its Impact on Students Performance
+AB  - Given the recent emergence of artificial intelligence as an important topic that can contribute to improve curricula and lecture delivery, an increasing number of scholars are investigating its impact in various educational fields. The ChatGPT, which is an artificial intelligence model developed by OpenAI, represents a significant advancement in the generative artificial intelligence area. Since its announcement, integrating the ChatGPT into computer programming curricula- and into other scientific curricula- has yielded some challenges. The main challenge is clearly evident in the conduct of in-class tests and in- lab assignments, where the students are given specific tasks to be accomplished within a certain time frame. As they might seek help from ChatGPT, these types of assessments could be considered a potential threat to academic integrity and may be viewed as a form of academic dishonesty. This study aims at integrating ChatGPT into computer programming curricula, exploring its potential to enhance undergraduate education. It follows a mixed methods approach to examine the potential integration of ChatGPT in teaching computer programming as a supplementary tool. A quasi-experimental design is followed, in which an experimental group is allowed to use ChatGPT and compared to a control group that was not. A research sample of 26 undergraduate students (13 males, 13 females) from the College of Education at Sultan Qaboos University participated in the study. The methodology encompassed three research instruments: in-class exams, in-lab assignments, and semi- structured interviews. These research instruments were utilized to assess the impact of ChatGPT on students' academic performance, which served as both independent (use of ChatGPT) and dependent (student performance) variables. The quantitative analysis revealed a significant enhancement in students' performance, while the qualitative analysis of semi- structured interviews indicated that participants view ChatGPT as a valuable support for learning. Feedback from participants suggested combining ChatGPT with traditional teaching methods to optimize learning outcomes. This study highlights the feasibility and educational benefits of incorporating AI tools like ChatGPT into teaching methodologies. It suggests that such integration can provide a more engaging and effective learning environment, potentially revolutionizing computer programming education. This paper supports e-learning practice by integrating AI-driven tools like ChatGPT into the educational framework and advances the e-learning area by demonstrating these technologies' potential to improve student academic performance in the learning environments. However, the study also acknowledges the need for further research to explore the long-term effects of AI integration in educational settings and to address any emerging challenges. These findings propose a promising direction for future curricular enhancements and suggest an effective method for the integration of AI technologies to support and enrich traditional educational frameworks.
+AU  - Abdulla, S
+AU  - Ismail, S
+AU  - Fawzy, Y
+AU  - Elhaj, A
+PY  - 2024
+JO  - ELECTRONIC JOURNAL OF E-LEARNING
+DO  - 10.34190/ejel.22.6.3380
+ER  - 
+
+TY  - JOUR
+TI  - Integrating Peer Assessment Cycle into ChatGPT for STEM Education: A Randomised Controlled Trial on Knowledge, Skills, and Attitudes Enhancement
+AB  - Background: Science, Technology, Engineering, and Mathematics (STEM) education in Asian universities struggles to integrate Knowledge, Skills, and Attitudes (KSA) due to large classes and student reluctance. While ChatGPT offers solutions, its conventional use may hinder independent critical thinking. Objectives: This study introduces PA-GPT, using ChatGPT as a "virtual peer" in peer assessments to promote active learning and enhance knowledge, higher-order thinking skills (HOTS), and attitudes--the core of KSA in STEM. Methods: A randomised controlled trial involved 61 first-year engineering students (43 males, 18 females) from a university in Southern Taiwan enrolled in "Network Embedded Systems and Applications." Participants, all with prior ChatGPT experience but no programming background, were purposively sampled. They were randomly assigned to the experimental group (n = 31) using PA-GPT or the control group (n = 30) using traditional ChatGPT. Over 8 weeks, data were collected using pre- and post-tests: a knowledge construction test (20 items, [alpha] = 0.85); a HOTS scale ([alpha] = 0.78-0.83) measuring critical thinking, problem-solving, and creativity; and the S-STEM questionnaire ([alpha] >0.80) assessing attitudes towards STEM subjects and 21st-century learning. ANCOVA analysed the data, controlling for pre-test scores, and Levene's test checked homogeneity of variances. Results and Conclusions: ANCOVA results showed that PA-GPT significantly outperformed traditional ChatGPT in enhancing knowledge construction (F = 9.89, p = 0.002), critical thinking (F = 37.00, p < 0.001), problem-solving (F = 9.40, p = 0.003), creativity (F = 7.22, p = 0.009), and attitudes towards mathematics (F = 25.52, p < 0.001), engineering/technology (F = 16.06, p < 0.001), and 21st-century learning (F = 26.38, p < 0.001). These findings demonstrate that PA-GPT effectively addresses challenges in student engagement and HOTS development in STEM education by simulating peer interactions. Peer Assessment with ChatGPT (PA-GPT) promotes active learning and self-reflection, potentially revolutionising AI-assisted education in large class settings. This study provides pioneering evidence for the effectiveness of AI-driven peer assessment in enhancing comprehensive STEM competencies, offering a promising direction for future educational technology integration.
+AU  - Wu, Ting-Ting
+AU  - Lee, Hsin-Yu
+AU  - Chen, Pei-Hua
+AU  - Lin, Chia-Ju
+AU  - Huang, Yueh-Min
+PY  - 2025
+JO  - Journal of Computer Assisted Learning
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating the Effectiveness of LLMs in Introductory Computer Science Education: A Semester-Long Field Study
+AB  - The integration of AI assistants, especially through the development of Large Language Models (LLMs), into computer science education has sparked significant debate, highlighting both their potential to augment student learning and the risks associated with their misuse. An emerging body of work has looked into using LLMs in education, primarily focusing on evaluating the performance of existing models or conducting short-term human subject studies. However, very little work has examined the impacts of LLM-powered assistants on students in entry-level programming courses, particularly in real-world contexts and over extended periods. To address this research gap, we conducted a semester-long, between-subjects study with 50 students using CodeTutor, an LLM-powered assistant developed by our research team. Our study results show that students who used CodeTutor (the "CodeTutor group" as the experimental group) achieved statistically significant improvements in their final scores compared to peers who did not use the tool (the "control group"). Within the CodeTutor group, those without prior experience with LLM-powered tools demonstrated significantly greater performance gain than their counterparts. We also found that students expressed positive feedback regarding CodeTutor's capability to comprehend their queries and assist in learning programming language syntax. However, they had concerns about CodeTutor's limited role in developing critical thinking skills. Over the course of the semester, students' agreement with CodeTutor's suggestions decreased, with a growing preference for support from traditional human teaching assistants. Our findings also show that students turned to CodeTutor for different tasks, including programming task completion, syntax comprehension, and debugging, particularly seeking help for programming assignments. Our analysis further reveals that the quality of user prompts was significantly correlated with CodeTutor's response effectiveness. Building upon these results, we discuss the implications of our findings for the need to integrate Generative AI literacy into curricula to foster critical thinking skills, and turn to examining the temporal dynamics of user engagement with LLM-powered tools. We further discuss the discrepancy between the anticipated functions of tools and students' actual capabilities, which sheds light on the need for tailored strategies to improve educational outcomes.
+AU  - Lyu, Wenhan
+AU  - Wang, Yimeng
+AU  - Chung, Tingting (Rachel)
+AU  - Sun, Yifan
+AU  - Zhang, Yixuan
+PY  - 2024
+JO  - In Proceedings of the eleventh ACM conference on learning@ scale
+DO  - 10.1145/3657604.3662036
+ER  - 
+
+TY  - JOUR
+TI  - Not the Silver Bullet: LLM-enhanced Programming Error Messages are Ineffective in Practice
+AB  - The sudden emergence of large language models (LLMs) such as ChatGPT has had a disruptive impact throughout the computing education community. LLMs have been shown to excel at producing correct code to CS1 and CS2 problems, and can even act as friendly assistants to students learning how to code. Recent work shows that LLMs demonstrate unequivocally superior results in being able to explain and resolve compiler error messagesâ€”for decades, one of the most frustrating parts of learning how to code. However, LLM-generated error message explanations have only been assessed by expert programmers in artificial conditions. This work sought to understand how novice programmers resolve programming error messages (PEMs) in a more realistic scenario. We ran a within-subjects study with n = 106 participants in which students were tasked to fix six buggy C programs. For each program, participants were randomly assigned to fix the problem using either a stock compiler error message, an expert-handwritten error message, or an error message explanation generated by GPT-4. Despite promising evidence on synthetic benchmarks, we found that GPT-4 generated error messages outperformed conventional compiler error messages in only 1 of the 6 tasks, measured by studentsâ€™ time-to-fix each problem. Handwritten explanations still outperform LLM and conventional error messages, both on objective and subjective measures.
+AU  - Santos, Eddie Antonio
+AU  - Becker, Brett A.
+PY  - 2024
+JO  - In Proceedings of the 2024 Conference on United Kingdom & Ireland Computing Education Research
+DO  - 10.1145/3689535.3689554
+ER  - 
+
+TY  - JOUR
+TI  - Assessing the Impact of Large Language Models on Cybersecurity Education: A Study of ChatGPT's Influence on Student Performance
+AB  - The popularity of chatbots to facilitate day-to-day business, including students and their study exercises, is on the rise. This paper investigates the extent and effects on the academic performance of students that leverage such tools. While many other approaches are hypothesized and discussed, we measure empirically. We recorded and compared the performance of cybersecurity students in weekly exercises and final exams over a period of three years. This allows us to have three groups with varying degrees of ChatGPT influence, namely no access, uncontrolled access, and controlled access. In an anonymous survey, we found that approximately 80% of our students utilize ChatGPT during the weekly assignments in 2023. However, none of them indicated this on their submission, despite it being a mandatory requirement. Through statistical analysis of achieved points in our sample groups, we identified that students perform similarly on the weekly assignments. However, their performance on the final examination deteriorates.
+AU  - Ohm, Marc
+AU  - Bungartz, Christian
+AU  - Boes, Felix
+AU  - Meier, Michael
+PY  - 2024
+JO  - In Proceedings of the 19th International Conference on Availability, Reliability and Security
+DO  - 10.1145/3664476.3670446
+ER  - 
+
+TY  - JOUR
+TI  - Generative AI in Introductory Programming Instruction: Examining the Assistance Dilemma with LLM-Based Code Generators
+AB  - Problem decomposition is an important skill in programming, allowing learners to break down complex tasks into manageable subgoals. However, translating these subgoals into executable code poses a significant challenge for novice programmers. In this study conducted in an introductory programming course, learners received instruction in stepwise refinement and integration of AI-generated code within their assignments. Throughout the course, learners were permitted to rely on AI code generators, following opportunities to receive feedback on their ability to read and write code without AI assistance. Our findings show that learners frequently relied on AI-generated code when working on assignments outside the classroom, but that the frequency of reliance varied from one assignment to another. The reliance on AI-generated code was not correlated with the learners' year in their degree, nor whether they were enrolled in a CS degree or not. Instead, it was associated with their prior knowledge, as learners who were less proficient in reading and writing code were more likely to seek AI assistance. AI tools were primarily used to translate subgoals into code, fix errors, and explain algorithmic concepts. Few learners encountered difficulties in understanding or integrating AI generated code into their solutions. Overall, learner performance in meeting assignment requirements was relatively high, regardless of their prior knowledge or reliance on AI code generators. We conclude that leveraging the capabilities of generative AI can effectively bridge the gap between problem-solving and implementation, enabling learners to engage in skills that might otherwise be beyond their reach.
+AU  - Poitras, Eric
+AU  - Crane, Brent
+AU  - Siegel, Angela
+PY  - 2024
+JO  - In Proceedings of the 2024 on ACM Virtual Global Computing Education Conference V. 1
+DO  - 10.1145/3649165.3690111
+ER  - 
+
+TY  - JOUR
+TI  - Insights from Social Shaping Theory: The Appropriation of Large Language Models in an Undergraduate Programming Course
+AB  - The capability of large language models (LLMs) to generate, debug, and explain code has sparked the interest of researchers and educators in undergraduate programming, with many anticipating their transformative potential in programming education. However, decisions about why and how to use LLMs in programming education may involve more than just the assessment of an LLMâ€™s technical capabilities. Using the social shaping of technology theory as a guiding framework, our study explores how studentsâ€™ social perceptions influence their own LLM usage. We then examine the correlation of self-reported LLM usage with studentsâ€™ self-efficacy and midterm performances in an undergraduate programming course. Triangulating data from an anonymous end-of-course student survey (n = 158), a mid-course self-efficacy survey (n=158), student interviews (n = 10), self-reported LLM usage on homework, and midterm performances, we discovered that studentsâ€™ use of LLMs was associated with their expectations for their future careers and their perceptions of peer usage. Additionally, early self-reported LLM usage in our context correlated with lower self-efficacy and lower midterm scores, while studentsâ€™ perceived over-reliance on LLMs, rather than their usage itself, correlated with decreased self-efficacy later in the course.
+AU  - Padiyath, Aadarsh
+AU  - Hou, Xinying
+AU  - Pang, Amy
+AU  - Viramontes Vargas, Diego
+AU  - Gu, Xingjian
+AU  - Nelson-Fromm, Tamara
+AU  - Wu, Zihan
+AU  - Guzdial, Mark
+AU  - Ericson, Barbara
+PY  - 2024
+JO  - In Proceedings of the 2024 ACM Conference on International Computing Education Research-Volume 1
+DO  - 10.1145/3632620.3671098
+ER  - 
+
+TY  - JOUR
+TI  - How Far Are We? The Triumphs and Trials of Generative AI in Learning Software Engineering
+AB  - Conversational Generative AI (convo-genAI) is revolutionizing Software Engineering (SE) as engineers and academics embrace this technology in their work. However, there is a gap in understanding the current potential and pitfalls of this technology, specifically in supporting students in SE tasks. In this work, we evaluate through a between-subjects study (N=22) the effectiveness of ChatGPT, a convo-genAI platform, in assisting students in SE tasks. Our study did not find statistical differences in participants' productivity or self-efficacy when using ChatGPT as compared to traditional resources, but we found significantly increased frustration levels. Our study also revealed 5 distinct faults arising from violations of Human-AI interaction guidelines, which led to 7 different (negative) consequences on participants.
+AU  - Choudhuri, Rudrajit
+AU  - Liu, Dylan
+AU  - Steinmacher, Igor
+AU  - Gerosa, Marco
+AU  - Sarma, Anita
+PY  - 2024
+JO  - In Proceedings of the IEEE/ACM 46th international conference on software engineering
+DO  - 10.1145/3597503.3639201
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating GenAI's Effectiveness for Students with Varied Programming Backgrounds in a Software Development Course
+AB  - Using Generative AI (GenAI) tools in education presents both opportunities and challenges to the traditional teaching methods and students' learning experience and outcomes, particularly in technical and programming courses. This experience report evaluates the impact of GenAI tools, specifically ChatGPT and GitHub CoPilot, in leveling the playing field for Information Systems students with varying technical backgrounds in an application design and development course. By integrating these tools into course labs and projects, this study aimed to determine whether they improve the success rates of less technically prepared and struggling students. Data were collected from five sessions of a semester-long course across two campuses, involving 162 students with five parallel sessions across two continents. The analysis of student performance metrics and surveys revealed that GenAI tools significantly helped students complete programming tasks. However, those who were less technically prepared and relied heavily on AI assistance struggled with more complex, transformative tasks, such as closed-book exams. These findings suggest that while GenAI tools can help close gaps in temporary programming skills, they are less effective - and may even exacerbate disparities - in fostering long-term deeper learning and developing transformative knowledge and critical thinking.
+AU  - Bouamor, Houda
+AU  - Gongora-Svartzman, Gabriela
+AU  - Heimann, Larry
+AU  - Huang, Shihong
+PY  - 2025
+JO  - In Proceedings of the 56th ACM Technical Symposium on Computer Science Education V. 2
+DO  - 10.1145/3641555.3705175
+ER  - 
+
+TY  - JOUR
+TI  - FEEDBOT: Formative Design Feedback on Programming Assignments
+AB  - This paper describes FEEDBOT, an open-source formative assessment tool leveraging large language models (LLMs) to provide structured, high-level feedback on design-oriented programming assignments. Designed to address the limitations of traditional autograding and overcome scaling challenges of formative assessment, FEEDBOT uses an existing pedagogical framework to provide targeted but limited actionable feedback. Early results demonstrate measurable improvements in student performance in a large introductory computer science course, while avoiding the pitfall of providing too much assistance that more unstructured tools commonly encounter. Although this experience report focuses on a particular implementation, we believe that FEEDBOT (and its general approach) is adaptable to many other contexts.
+AU  - Zhu, Elaine
+AU  - Teja, Smaran
+AU  - Coombes, Chris
+AU  - Patterson, Daniel
+PY  - 2025
+JO  - In Proceedings of the 30th ACM Conference on Innovation and Technology in Computer Science Education V. 1
+DO  - 10.1145/3724363.3729063
+ER  - 
+
+TY  - JOUR
+TI  - Will Your Next Pair Programming Partner Be Human? An Empirical Evaluation of Generative AI as a Collaborative Teammate in a Semester-Long Classroom Setting
+AB  - Generative AI (GenAI), especially Large Language Models (LLMs), is rapidly reshaping both programming workflows and computer science education. Many programmers now incorporate GenAI tools into their workflows, including for collaborative coding tasks such as pair programming. While prior research has demonstrated the benefits of traditional pair programming and begun to explore GenAI-assisted coding, the role of LLM-based tools as collaborators in pair programming remains underexamined. In this work, we conducted a mixed-methods study with 39 undergraduate students to examine how GenAI influences collaboration, learning, and performance in pair programming. Specifically, students completed six in-class assignments under three conditions: Traditional Pair Programming (PP), Pair Programming with GenAI (PAI), and Solo Programming with GenAI (SAI). They used both LLM-based inline completion tools (e.g., GitHub Copilot) and LLM-based conversational tools (e.g., ChatGPT). Our results show that students in the PAI condition achieved the highest assignment scores, whereas those in the SAI condition attained the lowest. Additionally, students' attitudes toward LLMs' programming capabilities improved significantly after collaborating with LLM-based tools, and preferences were largely shaped by the perceived usefulness for completing assignments and learning programming skills, as well as the quality of collaboration. Our qualitative findings further reveal that while students appreciated LLM-based tools as valuable pair programming partners, they also identified limitations (e.g., contextual constraints and possibly outdated knowledge bases), and had different expectations compared to human teammates. Students in our study primarily relied on LLM-based tools for syntax clarification and conceptual guidance, while turning to human partners for idea exchanges. Our study provides one of the first empirical evaluations of GenAI as a pair programming collaborator through a comparison of three conditions (PP, PAI, and SAI). We also discuss the design implications and pedagogical considerations for future GenAI-assisted pair programming approaches.
+AU  - Lyu, Wenhan
+AU  - Wang, Yimeng
+AU  - Sun, Yifan
+AU  - Zhang, Yixuan
+PY  - 2025
+JO  - In Proceedings of the Twelfth ACM Conference on Learning@ Scale
+DO  - 10.1145/3698205.3729544
+ER  - 
+
+TY  - JOUR
+TI  - The Effects of GitHub Copilot on Computing Students' Programming Effectiveness, Efficiency, and Processes in Brownfield Coding Tasks
+AB  - When graduates of computing degree programs enter the software industry, they will most likely join teams working on legacy code bases developed by people other than themselves. In these so-called brownfield software development settings, generative artificial intelligence (GenAI) coding assistants like GitHub Copilot are rapidly transforming software development practices, yet the impact of GenAI on student programmers performing brownfield development tasks remains underexplored. This paper investigates how GitHub Copilot influences undergraduate studentsâ€™ programming performance, behaviors, and understanding when completing brownfield programming tasks in which they add new code to an unfamiliar code base. We conducted a controlled experiment in which 10 undergraduate computer science students completed highly similar brownfield development tasks with and without Copilot in a legacy web application. Using a mixed-methods approach combining performance analysis, behavioral analysis, and exit interviews, we found that students completed tasks 34.9% faster (p &lt; 0.05) and made 50.0% more solution progress (p &lt; 0.05) when using Copilot. Moreover, our analysis revealed that, when using Copilot, students spent 10.6% less time manually writing code (p &lt; 0.05), and 11.6% less time conducting web searches (p &lt; 0.05), providing evidence of a fundamental shift in how they engaged in programming. In exit interviews, students reported concerns about not understanding how or why Copilot suggestions work. This research suggests the need for computing educators to develop new pedagogical approaches that leverage GenAI assistantsâ€™ benefits while fostering reflection on how and why GenAI suggestions address brownfield programming tasks. Complete study results and analysis are presented at ghcopilot-icer.github.io.
+AU  - Shihab, Md Istiak Hossain
+AU  - Hundhausen, Christopher
+AU  - Tariq, Ahsun
+AU  - Haque, Summit
+AU  - Qiao, Yunhan
+AU  - Mulanda, Brian Wise
+PY  - 2025
+JO  - In Proceedings of the 2025 ACM Conference on International Computing Education Research V. 1
+DO  - 10.1145/3702652.3744219
+ER  - 
+
+TY  - JOUR
+TI  - Evaluating Student Performance and Interactions in Generative AI-Integrated SQL Practical Tests
+AB  - The growing use of Generative AI (GenAI) necessitates a re-evaluation of the design of programming assessments. This two-phase study examines the effects of GenAI integration into an introductory database unit, analysing student performance and problem-solving strategies through their interactions with GenAI during an SQL programming test. In the first phase of the study, 1,304 students participated in the practical test without prior integration of GenAI into the learning activities. The findings indicate that GenAI enhances performance for high-achieving students but is less effective for those struggling with fundamental concepts. The second phase will embed GenAI into lesson plans, allowing a direct comparison of its impact on student learning and assessment outcomes. This research aims to inform the best practices for GenAI-integrated assessments, with a focus on database education.
+AU  - Ramakrishnan, Charanya
+AU  - Cassidy, Steve
+AU  - Bower, Matt
+PY  - 2025
+JO  - In Proceedings of the 30th ACM Conference on Innovation and Technology in Computer Science Education V. 2
+DO  - 10.1145/3724389.3730785
+ER  - 
+
+TY  - JOUR
+TI  - A Critical Approach to ChatGPT: An Experience in SQL Learning
+AB  - ChatGPT potential value in education is broadly recognized and many studies report experiments of its use inside or outside the classroom by students and teachers. On the other hand, the use of ChatGPT rises lots of concerns about well-known problems such as hallucination, plagiarism, overreliance, or misinformation. It is of primary importance to teach students a correct and constructive use of ChatGPT and a critical approach to its returned outputs. The paper presents a classroom experience where students were asked to interact with ChatGPT in the context of a database course. The declared challenge for the students was, given a set of predefined relational database schemata, to invent questions for ChatGPT and try to force wrong SQL solutions. Students had to record the question, the ChatGPT solution, their solution, and the comments about the eventual ChatGPT syntactical and/or semantical errors. This gamification approach was meant to enhance students' motivation, but the main teachers' goal was to make them reflect critically (i) on ChatGPT output, experiencing that it does make mistakes, (ii) on the interpretation of ChatGPT errors, and (iii) on the possible strategies for forcing ChatGPT errors. The experiment involved 166 B.S. students in Engineering and the collected data have been analyzed under different points of view to get an insight into the approach and the critical attitude of the students. The paper reports the results of this analysis and discusses the impact of the activity on learning by analyzing the correlation between students' participation and exam performance.
+AU  - Farinetti, Laura
+AU  - Cagliero, Luca
+PY  - 2025
+JO  - In Proceedings of the 56th ACM Technical Symposium on Computer Science Education V. 1
+DO  - 10.1145/3641554.3701932
+ER  - 
+
+TY  - JOUR
+TI  - PromptTutor: Effects of an LLM-Based Chatbot on Learning Outcomes and Motivation in Flipped Classrooms
+AB  - This study explores the integration of a Large Language Model (LLM) based chatbot, PromptTutor, into flipped classrooms (FC) for undergraduate Computer Science (CS) education. PromptTutor is designed to provide personalized, immediate feedback to support student learning in FC by incorporating reflective learning and scaffolding strategies. The traditional FC typically lacks this immediate feedback during the pre-class learning phase, risking decreased student motivation according to existing literature. This study examines if students improve in learning outcomes and motivation after using PromptTutor. Through a controlled crossover experiment with 50 students, the study demonstrates statistically significant improvements in students' quiz performance and motivation compared to traditional FC. Our work underscores the potential of LLM-based tools in addressing FC challenges, offering actionable insights for educators and institutional leaders in technology-enhanced learning environments.
+AU  - Zhang, Yuhao
+AU  - Ouh, Eng Lieh
+AU  - Ho, Adam
+AU  - Lo, Siaw Ling
+AU  - Tan, Kar Way
+AU  - Lin, Feng
+PY  - 2025
+JO  - In Proceedings of the 30th ACM Conference on Innovation and Technology in Computer Science Education V. 1
+DO  - 10.1145/3724363.3729095
+ER  - 
+
+TY  - JOUR
+TI  - A Comparative Study on ChatGPT and Checklist as Support Tools for Unit Testing Education
+AB  - Testing is widely practiced in software engineering, and many tools have been developed to support students in learning testing. Prior research suggests that a lightweight testing checklist improves learning outcomes but doesn't address students' challenges in writing test code that matches their intentions or design. Meanwhile, generative AI tools (e.g., ChatGPT) bring new promise as another form of software assistance tool. In this study, we examined the impact of various support tools (checklist, ChatGPT, or both) on unit testing among 42 students. Our results indicated that using these tools individually or in combination produced a comparable effect on student performance in unit testing. Students preferred using the checklist but acknowledged ChatGPT's effectiveness in accelerating task completion and addressing programming language challenges. While ChatGPT demonstrated potential benefits for testing education, it did not overcome the implementation challenges identified in the previous study. Moreover, reliance on ChatGPT may hinder students' deeper engagement with new concepts, which is crucial for comprehensive learning, as they often interact superficially with AI-generated responses without employing the critical thinking necessary to evaluate the information provided. Therefore, we proposed recommendations for both students and instructors on adapting to learning and teaching in the AI era and offer insights into the evolving role of AI in education.
+AU  - Fang, Zihan
+AU  - Li, Jiliang
+AU  - Liang, Anda
+AU  - Bai, Gina R.
+AU  - Huang, Yu
+PY  - 2025
+JO  - In Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering
+DO  - 10.1145/3696630.3727244
+ER  - 
+
+TY  - JOUR
+TI  - Understanding Optimal Interactions between Students and a Chatbot during a Programming Task
+AB  - This study explores integrating Large Language Models (LLMs) into computer science education by examining undergraduate interactions with a GPT-4-based chatbot during a formative assignment in an introductory course. We aim to delineate optimal help-seeking behaviors and ascertain if effective problem-navigating strategies correlate with improved learning outcomes. Using descriptive statistics and Structural Topic Modeling (STM), we analyze the types of questions posed and their connection to task completion success. Findings reveal a positive association between the number of attempts and help requests, indicating more engaged students seek assistance. STM analysis shows high-ability students address abstract concepts early, while lower-ability students focus on syntax-related issues. These insights underscore the need to evaluate interaction behaviors to optimize chatbot use in education, leading to proposed guidelines to enhance chatbot utilization, promoting responsible use and maximizing educational advantages.
+AU  - Shin, Jinnie
+AU  - Cruz-Castro, Laura
+AU  - Yang, Zhenlin
+AU  - Castelblanco, Gabriel
+AU  - Aggarwal, Ashish
+AU  - Leite, Walter L.
+AU  - Carroll, Bruce F.
+PY  - 2025
+JO  - In 2024 Winter Simulation Conference (WSC)
+ER  - 
+
+TY  - JOUR
+TI  - Exploring the Design Space of Cognitive Engagement Techniques with AI-Generated Code for Enhanced Learning
+AB  - Novice programmers are increasingly relying on Large Language Models (LLMs) to generate code for learning programming concepts. However, this interaction can lead to superficial engagement, giving learners an illusion of learning and hindering skill development. To address this issue, we conducted a systematic design exploration to develop seven cognitive engagement techniques aimed at promoting deeper engagement with AI-generated code. In this paper, we describe our design process, the initial seven techniques and results from a between-subjects study (N=82). We then iteratively refined the top techniques and further evaluated them through a within-subjects study (N=42). We evaluate the friction each technique introduces, their effectiveness in helping learners apply concepts to isomorphic tasks without AI assistance, and their success in aligning learnersâ€™ perceived and actual coding abilities. Ultimately, our results highlight the most effective technique: guiding learners through the step-by-step problem-solving process, where they engage in an interactive dialog with the AI, prompting what needs to be done at each stage before the corresponding code is revealed.
+AU  - Kazemitabaar, Majeed
+AU  - Huang, Oliver
+AU  - Suh, Sangho
+AU  - Henley, Austin Z
+AU  - Grossman, Tovi
+PY  - 2025
+JO  - In Proceedings of the 30th international conference on intelligent user interfaces
+DO  - 10.1145/3708359.3712104
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence Generation Content Empowering Java Framework Application Course for Software Technology Major
+AB  - With the rapid development of artificial intelligence-generated content (AIGC) technology, its application in the field of education has gradually become an important direction of teaching reform. This paper takes the course of â€œJava Framework Application â€œin software technology major as the research object, discusses how to empower the traditional teaching mode through AIGC technology, and improve the teaching quality and practical effect of the course. Firstly, the pain points existing in the current Java framework course teaching were analyzed, including the shortage of case resources, the single practice scene, and the lack of personalized guidance. Secondly, combined with the technical characteristics of AIGC, a multi-dimensional application model covering code generation, intelligent question answering, scene simulation and learning effect evaluation was constructed. By introducing a large language model to automatically generate customized case codes of mainstream frameworks such as Spring Boot and MyBatis, conversational AI is used to assist students to solve development problems in real time, and a virtual project scene is constructed based on generative technology to strengthen engineering practice ability. Teaching practice shows that the application of AIGC technology greatly improves students 'code standardization and project development efficiency, and teachers can accurately locate learning weaknesses through intelligent analysis tools. This study provides a reusable implementation path for the intelligent transformation of technology courses, and verifies the empowering value of generative artificial intelligence in the field of vocational education, which has important reference significance for the optimization of future curriculum system.
+AU  - Zhang, Jiahao
+PY  - 2025
+JO  - In Proceedings of the 2nd Guangdong-Hong Kong-Macao Greater Bay Area International Conference on Digital Economy and Artificial Intelligence
+DO  - 10.1145/3745238.3745456
+ER  - 
+
+TY  - JOUR
+TI  - The Reel Deal: Designing and Evaluating LLM-Generated Short-Form Educational Videos
+AB  - Short-form videos are gaining popularity in education due to their concise and accessible format that enables microlearning. Yet, most of these videos are manually created. Even for those automatically generated using artificial intelligence (AI), it is not well understood whether or how they affect learning outcomes, user experience, and trust. To address this gap, we developed ReelsEd, which is a web-based system that uses large language models (LLMs) to automatically generate structured short-form video (i.e., reels) from lecture long-form videos while preserving instructor-authored material. In a between-subject user study with 62 university students, we evaluated ReelsEd and demonstrated that it outperformed traditional long-form videos in engagement, quiz performance, and task efficiency without increasing cognitive load. Learners expressed high trust in our system and valued its clarity, usefulness, and ease of navigation. Our findings point to new design opportunities for integrating generative AI into educational tools that prioritize usability, learner agency, and pedagogical alignment.
+AU  - Stavrinou, Lazaros
+AU  - Constantinides, Argyris
+AU  - Belk, Marios
+AU  - Vassiliou, Vasos
+AU  - Liarokapis, Fotis
+AU  - Constantinides, Marios
+PY  - 2025
+JO  - In Proceedings of the 3rd International Conference of the ACM Greek SIGCHI Chapter
+DO  - 10.1145/3749012.3749048
+ER  - 
+
+TY  - JOUR
+TI  - DevCoach: Supporting Students Learning the Software Development Life Cycle with a Generative AI powered Multi-Agent System
+AB  - The software development life cycle (SDLC) is vital for ensuring the quality of software systems. However, learning SDLC concepts presents unique challenges, such as the need for effective collaboration, real-time interaction, and access to diverse skill sets represented in software development teams. To address these problems, we present DevCoach, a generative AI powered multi-agent system designed to support students learning the SDLC. DevCoach allows students to interact with generative AI agents simulating the different roles in the software development team, engaging in tasks across different phases of SDLC. Through a user study (n = 20), we evaluate the system's effectiveness in enhancing learning, impact on SDLC deliverables, and support for Community of Inquiry (CoI) elements necessary for effective and supportive learning environments. Our results reveal that students using DevCoach achieved significantly higher learning gains and improved task completion rates across all SDLC phases. The system also supports CoI elements, particularly perceived social presence. Participants also lauded the immediate context-aware feedback, interactive learning environment, and diverse expertise provided by the roles within the multi-agent team. These findings demonstrate the potential of generative AI to enhance software engineering education by making it more effective, engaging, and interactive, providing students with collaborative and practical learning experiences.
+AU  - Wang, Tianjia
+AU  - Trimble, Matthew
+AU  - Brown, Chris
+PY  - 2025
+JO  - In Proceedings of the 33rd ACM International Conference on the Foundations of Software Engineering
+DO  - 10.1145/3696630.3727255
+ER  - 
+
+TY  - JOUR
+TI  - Assistance or Disruption? Exploring and Evaluating the Design and Trade-offs of Proactive AI Programming Support
+AB  - AI programming tools enable powerful code generation, and recent prototypes attempt to reduce user effort with proactive AI agents, but their impact on programming workflows remains unexplored. We introduce and evaluate Codellaborator, a design probe LLM agent that initiates programming assistance based on editor activities and task context. We explored three interface variants to assess trade-offs between increasingly salient AI support: prompt-only, proactive agent, and proactive agent with presence and context (Codellaborator). In a within-subject study (N = 18), we find that proactive agents increase efficiency compared to prompt-only paradigm, but also incur workflow disruptions. However, presence indicators and interaction context support alleviated disruptions and improved usersâ€™ awareness of AI processes. We underscore trade-offs of Codellaborator on user control, ownership, and code understanding, emphasizing the need to adapt proactivity to programming processes. Our research contributes to the design exploration and evaluation of proactive AI systems, presenting design implications on AI-integrated programming workflow.
+AU  - Pu, Kevin
+AU  - Lazaro, Daniel
+AU  - Arawjo, Ian
+AU  - Xia, Haijun
+AU  - Xiao, Ziang
+AU  - Grossman, Tovi
+AU  - Chen, Yan
+PY  - 2025
+JO  - In Proceedings of the 2025 CHI conference on human factors in computing systems
+DO  - 10.1145/3706598.3713357
+ER  - 
+
+TY  - JOUR
+TI  - Developing Critical Thinking with AI Coding Assistants: An Educational Experience focusing on Testing and Legacy Code
+AB  - The rise of AI coding assistants, like GitHub Copilot, is transforming software development. These tools promise productivity gains and support for various tasks, from code generation to explain legacy systems. However, their integration into education raises pedagogical challenges: How can we use their potential without compromising students' autonomy and mastery of fundamental concepts? How can we stay critical of their limitations?This paper explores these questions through a structured educational experience. It is based on a guided tutorial designed to confront students with the assistants' limitations. A simultaneous questionnaire is provided to allow students to take the necessary time to thoroughly analyze the assistant's responses. The tutorial has three stages. It introduces students to real-world scenarios of increasing complexity: getting started, implementing business rules, and working on a legacy project.This approach helps develop skills such as critical thinking, prompt refinement, and error correction. The results also show that well-supervised use of coding assistants can enhance teaching in testing and working with legacy code. They help students overcome initial roadblocks and encourage them to think about best practices. Furthermore, students themselves highlight the importance of supervising these tools to maintain their autonomy.
+AU  - Blasquez, Isabelle
+PY  - 2025
+JO  - In Proceedings of the 30th ACM Conference on Innovation and Technology in Computer Science Education V. 1
+DO  - 10.1145/3724363.3729050
+ER  - 
+
+TY  - JOUR
+TI  - Understanding Help-Seeking Behavior of Students Using LLMs vs. Web Search for Writing SQL Queries
+AB  - Growth in the use of large language models (LLMs) in programming education is altering how students write SQL queries. Traditionally, students relied heavily on web search for coding assistance, but this has shifted with the adoption of LLMs like ChatGPT. However, the comparative process and outcomes of using web search versus LLMs for coding help remain underexplored. To address this, we conducted a randomized interview study in a database classroom to compare web search and LLMs, including a publicly available LLM (ChatGPT) and an instructor-tuned LLM, for writing SQL queries. Our findings indicate that using an instructor-tuned LLM required significantly more interactions than both ChatGPT and web search, but resulted in a similar number of edits to the final SQL query. No significant differences were found in the quality of the final SQL queries between conditions, although the LLM conditions directionally showed higher query quality. Furthermore, students using instructor-tuned LLM reported a lower mental demand. These results have implications for learning and productivity in programming education.
+AU  - Kumar, Harsh
+AU  - Reza, Mohi
+AU  - Thomas-Mitchell, Jeb
+AU  - Musabirov, Ilya
+AU  - Zhang, Lisa
+AU  - Liut, Michael
+PY  - 2025
+JO  - In Proceedings of the 4th International Workshop on Data Systems Education: Bridging Education Practice with Education Research
+DO  - 10.1145/3735091.3737569
+ER  - 
+
+TY  - JOUR
+TI  - Understanding the Impact of Using Generative AI Tools in a Database Course
+AB  - Generative Artificial Intelligence (GenAI) and Large Language Models (LLMs) have led to changes in educational practices by creating opportunities for personalized learning and immediate support. Computer science student perceptions and behaviors towards GenAI tools have been studied, but the effects of such tools on student learning have yet to be determined conclusively. We investigate the impact of GenAI tools on computing studentsâ€™ performance in a database course and aim to understand why students use GenAI tools in assignments. Our mixed-methods study (N=226) asked students to self-report whether they used a GenAI tool to complete a part of an assignment and why. Our results reveal that students utilizing GenAI tools performed better on the assignment part in which LLMs were permitted but did worse in other parts of the assignment and in the course overall. Also, those who did not use GenAI tools viewed more discussion board posts and participated more than those who used ChatGPT. This suggests that using GenAI tools may not lead to better skill development or mental models, at least not if the use of such tools is unsupervised, and that engagement with official course help supports may be affected. Further, our thematic analysis of reasons for using or not using GenAI tools, helps understand why students are drawn to these tools. Shedding light into such aspects empowers instructors to be proactive in how to encourage, supervise, and handle the use or integration of GenAI into courses, fostering good learning habits. Â© 2025 Elsevier B.V., All rights reserved.
+AU  - Osorio, V.R.
+AU  - Zavaleta-Bernuy, A.Z.
+AU  - Simion, B.
+AU  - Liut, M.
+PY  - 2025
+JO  - In Proceedings of the 56th ACM Technical Symposium on Computer Science Education V. 1
+DO  - 10.1145/3641554.3701785
+ER  - 
+
+TY  - JOUR
+TI  - Itâ€™s Dangerous to Prompt Alone! Exploring How Fine-Tuning GPT-4o Affects Novicesâ€™ Programming Error Resolution
+AB  - Large language models (LLMs) like GPT-4o are increasingly being incorporated into computer science classrooms in tasks such as helping students resolve programming error messages. Prior work has found weak or insignificant support that LLM-generated error explanations help students resolve errors faster, especially compared to expert-handwritten error explanations. This work explores how GPT-4o can be influenced through fine-tuning to produce error explanations that resemble expert-handwritten explanations. We evaluate how three error message styles (traditional Python error messages, baseline GPT-4o explanations, fine-tuned GPT-4o explanations) affect novice programmersâ€™ ability to resolve programming errors. Eighty ( n = 80 ) CS1 students completed six debugging tasks using a within-subjects study design that ensured each participant saw each of the three error message styles twice. We measured time-to-fix, number of code reruns, task failure rate, and then asked for studentsâ€™ preferences. Participants were found to resolve errors significantly faster with the fine-tuned GPT-4o messages, but, like prior work, we could not find a statistically significant difference between the baseline GPT-4o and traditional Python error messages. Error message style had no effect on number of reruns and task failures; however, the particular debugging task had a significant difference on both. Despite solving problems faster with the fine-tuned GPT-4o model, participants preferred the baseline GPT-4o output (similar to unmodified ChatGPT). These findings strongly suggest that the nature of the debugging task has a greater effect on novice programmersâ€™ error resolution than whether or not the students use a GenAI system to help them debug. Â© 2025 Elsevier B.V., All rights reserved.
+AU  - Santos, E.A.
+AU  - Salmon, A.
+AU  - Hammer, K.
+PY  - 2025
+JO  - IEEE Access
+DO  - 10.1109/ACCESS.2025.3613500
+ER  - 
+
+TY  - JOUR
+TI  - AI Enhanced Intelligent Texts and Learning Gains
+AB  - This study provides evidence that students in an introductory computer science class benefitted from the use of an intelligent text that enhanced the reading experience by making it more interactive through the use of large language models (LLMs) as compared to the use of static, digital textbook. Results indicate that higher performing students score higher in a post-test when reading an intelligent text. Secondary results show that learning gains were greater in the pre-test than the post-test for students using the intelligent text. Overall, the study indicates the AI enhanced texts can lead to learning gains in computer science classrooms. Â© 2025 Elsevier B.V., All rights reserved.
+AU  - Crossley, S.
+AU  - Choi, J.S.
+AU  - Morris, W.
+AU  - Holmes, L.
+AU  - Joyner, D.A.
+PY  - 2025
+JO  - CEUR Workshop Proceedings
+ER  - 
+
+TY  - JOUR
+TI  - Supporting Self-Reflection at Scale with Large Language Models: Insights from Randomized Field Experiments in Classrooms
+AB  - Self-reflection on learning experiences constitutes a fundamental cognitive process, essential for consolidating knowledge and enhancing learning efficacy. However, traditional methods to facilitate reflection often face challenges in personalization, immediacy of feedback, engagement, and scalability. Integration of Large Language Models (LLMs) into the reflection process could mitigate these limitations. In this paper, we conducted two randomized field experiments in undergraduate computer science courses to investigate the potential of LLMs to help students engage in post-lesson reflection. In the first experiment (N=145), students completed a take-home assignment with the support of an LLM assistant; half of these students were then provided access to an LLM designed to facilitate self-reflection. The results indicated that the students assigned to LLM-guided reflection reported somewhat increased self-confidence compared to peers in a no-reflection control and a non-significant trend towards higher scores on a later assessment. Thematic analysis of students' interactions with the LLM showed that the LLM often affirmed the student's understanding, expanded on the student's reflection, and prompted additional reflection; these behaviors suggest ways LLM-interaction might facilitate reflection. In the second experiment (N=112), we evaluated the impact of LLM-guided self-reflection against other scalable reflection methods, such as questionnaire-based activities and review of key lecture slides, after assignment. Our findings suggest that the students in the questionnaire and LLM-based reflection groups performed equally well and better than those who were only exposed to lecture slides, according to their scores on a proctored exam two weeks later on the same subject matter. These results underscore the utility of LLM-guided reflection and questionnaire-based activities in improving learning outcomes. Our work highlights that focusing solely on the accuracy of LLMs can overlook their potential to enhance metacognitive skills through practices such as self-reflection. We discuss the implications of our research for the learning-at-scale community, highlighting the potential of LLMs to enhance learning experiences through personalized, engaging, and scalable reflection practices. Â© 2024 Elsevier B.V., All rights reserved.
+AU  - Kumar, H.
+AU  - Xiao, R.
+AU  - Lawson, B.
+AU  - Musabirov, I.
+AU  - Shi, J.
+AU  - Wang, X.
+AU  - Luo, H.
+AU  - Williams, J.J.
+AU  - Rafferty, A.N.
+AU  - Stamper, J.
+AU  - Liut, M.
+PY  - 2024
+JO  - In Proceedings of the eleventh ACM conference on learning@ scale
+DO  - 10.1145/3657604.3662042
+ER  - 
+
+TY  - JOUR
+TI  - Coding Buddy: An Adaptive AI-Powered Platform for Personalized Learning
+AB  - In today's fast-paced tech world, students often struggle to keep up with complex programming concepts. Traditional online learning platforms fail to adapt to individual learning speeds, leaving many students frustrated and falling behind. Our research introduces 'Coding Buddy,' an innovative online learning system designed to solve this problem. Coding Buddy uses advanced technology to track how each student learns and adapts the course content accordingly. By analyzing factors like the time spent on each lesson, the types of mistakes made, and how often students ask for help, our system creates a personalized learning experience. Our study of 1,000 computer science students showed that 70% found traditional online courses too rigid. With Coding Buddy, 85% of students reported better understanding of complex topics. The system's ability to adjust difficulty levels in real-time led to a 40% increase in course completion rates. The key innovation is our use of AI-powered chat assistants and granular difficulty levels. This allows Coding Buddy to offer explanations in simpler language when needed, or provide more challenging content for advanced learners. Our results suggest that this personalized approach significantly improves learning outcomes in tech education. By addressing the individual needs of each student, Coding Buddy represents a major step forward in online programming education, potentially revolutionizing how we teach and learn complex technical skills. Â© 2024 Elsevier B.V., All rights reserved.
+AU  - Nutalapati, H.
+AU  - Velmurugan, S.
+AU  - Tiglao, N.M.
+PY  - 2024
+JO  - In 2024 International Symposium on Networks, Computers and Communications (ISNCC)
+DO  - 10.1109/ISNCC62547.2024.10759044
+ER  - 
+
+TY  - JOUR
+TI  - Generating Situated Reflection Triggers About Alternative Solution Paths: A Case Study ofÂ Generative AI forÂ Computer-Supported Collaborative Learning
+AB  - An advantage of Large Language Models (LLMs) is their contextualization capability â€“ providing different responses based on student inputs like solution strategy or prior discussion, to potentially better engage students than standard feedback. We present a design and evaluation of a proof-of-concept LLM application to offer students dynamic and contextualized feedback. Specifically, we augment an Online Programming Exercise bot for a college-level Cloud Computing course with ChatGPT, which offers students contextualized reflection triggers during a collaborative query optimization task in database design. We demonstrate that LLMs can be used to generate highly situated reflection triggers that incorporate details of the collaborative discussion happening in context. We discuss in depth the exploration of the design space of the triggers and their correspondence with the learning objectives as well as the impact on student learning in a pilot study with 34 students. Â© 2024 Elsevier B.V., All rights reserved.
+AU  - Naik, Atharva, Jessica Ruhan Yin, Anusha Kamath, Qianou Ma, Sherry Tongshuang Wu, Charles Murray, Christopher Bogart, Majd Sakr, and Carolyn P. Rose.
+PY  - 2024
+JO  - Lecture Notes in Computer Science
+DO  - 10.1007/978-3-031-64302-6_4
+ER  - 
+
+TY  - JOUR
+TI  - Transformative Potentials and Ethical Considerations of AI Tools in Higher Education: Case Studies and Reflections
+AB  - This paper examines the transformative impact of Artificial Intelligence (AI) tools, especially Large Language Models like ChatGPT, on higher education. Focusing on how AI can enhance and challenge the learning environment, it navigates through the benefits and ethical concerns, such as privacy issues, overreliance on the technology itself, and potential biases. The article's core comprises two practical case studies-one in computer science, where ChatGPT aids in teaching programming, and another in English composition, exploring its role in developing writing skills. In the computer science context, ChatGPT shows how AI can introduce diverse problem-solving approaches and elevate student engagement, with notable improvements in students' comprehension and application of programming techniques. In English composition, the integration of ChatGPT assists in crafting texts, highlighting the balance needed between AI assistance and human critical thinking. Concluding with a call for a balanced approach, the study emphasizes that AI should complement, not substitute, traditional teaching methods. It advocates for a responsible and ethical application of AI in education, underlining the need to integrate technological advancements with fundamental core literacies to elevate the academic experience of all students. Â© 2024 Elsevier B.V., All rights reserved.
+AU  - Woerner, J.H.R.
+AU  - Turtova, A.P.
+AU  - Lang, A.S.I.D.
+PY  - 2024
+JO  - Conference Proceedings - IEEE SOUTHEASTCON
+DO  - 10.1109/SoutheastCon52093.2024.10500042
+ER  - 
+
+TY  - JOUR
+TI  - Challenging the Confirmation Bias: Using ChatGPT as a Virtual Peer for Peer Instruction in Computer Programming Education
+AB  - This paper proposes the implementation of Chat-GPT, a large language model, as a virtual peer for peer instruction in computer programming courses. The authors argue that AI tools, including ChatGPT, can bring benefits such as personalized learning, instant feedback, and active engagement to the classroom. An experiment was conducted with two groups of programming students: one receiving traditional instruction and the other utilizing the ChatGPT-based peer instruction model. Both groups were given the same programming assignments and assessments. The results indicated that the ChatGPT group outperformed the traditionally instructed group, demonstrating better programming skills and a deeper understanding of concepts. The ChatGPT group also reported higher engagement and satisfaction. However, some difficulties were observed when using ChatGPT for more abstract problems. Overall, the study highlights the effectiveness of using ChatGPT as a virtual peer to enhance active learning and student outcomes in computer programming courses, challenging biases regarding AI's potential benefits in education. The authors hope this study encourages educators to embrace AI tools in the classroom and overcome confirmation biases about their impact. Â© 2024 Elsevier B.V., All rights reserved.
+AU  - Dos Santos, O.L.
+AU  - Cury, D.
+PY  - 2023
+JO  - Proceedings - Frontiers in Education Conference, FIE
+DO  - 10.1109/FIE58773.2023.10343247
+ER  - 
+
+TY  - JOUR
+TI  - Learning from Teaching Assistants to Program with Subgoals: Exploring the Potential for AI Teaching Assistants
+AB  - With recent advances in generative AI, conversational models like ChatGPThave become feasible candidates for TAs. We investigate the practicality ofusing generative AI as TAs in introductory programming education by examiningnovice learners' interaction with TAs in a subgoal learning environment. Tocompare the learners' interaction and perception of the AI and human TAs, weconducted a between-subject study with 20 novice programming learners. Learnerssolve programming tasks by producing subgoals and subsolutions with theguidance of a TA. Our study shows that learners can solve tasks faster withcomparable scores with AI TAs. Learners' perception of the AI TA is on par withthat of human TAs in terms of speed and comprehensiveness of the replies andhelpfulness, difficulty, and satisfaction of the conversation. Finally, wesuggest guidelines to better design and utilize generative AI as TAs inprogramming education from the result of our chat log analysis.
+AU  - Changyoon Lee, Junho Myung, Jieun Han, Jiho Jin, Alice Oh
+PY  - 2023
+JO  - arXiv
+DO  - 10.48550/arXiv.2309.10419
+ER  - 
+
+TY  - JOUR
+TI  - Teach AI How to Code: Using Large Language Models as Teachable Agents for Programming Education
+AB  - This work investigates large language models (LLMs) as teachable agents forlearning by teaching (LBT). LBT with teachable agents helps learners identifyknowledge gaps and discover new knowledge. However, teachable agents requireexpensive programming of subject-specific knowledge. While LLMs as teachableagents can reduce the cost, LLMs' expansive knowledge as tutees discourageslearners from teaching. We propose a prompting pipeline that restrains LLMs'knowledge and makes them initiate "why" and "how" questions for effectiveknowledge-building. We combined these techniques into TeachYou, an LBTenvironment for algorithm learning, and AlgoBo, an LLM-based tutee chatbot thatcan simulate misconceptions and unawareness prescribed in its knowledge state.Our technical evaluation confirmed that our prompting pipeline can effectivelyconfigure AlgoBo's problem-solving performance. Through a between-subject studywith 40 algorithm novices, we also observed that AlgoBo's questions led toknowledge-dense conversations (effect size=0.71). Lastly, we discuss designimplications, cost-efficiency, and personalization of LLM-based teachableagents.
+AU  - Hyoungwook Jin, Seonghee Lee, Hyungyu Shin, Juho Kim
+PY  - 2023
+JO  - arXiv
+DO  - 10.48550/arXiv.2309.14534
+ER  - 
+
+TY  - JOUR
+TI  - How to Teach Programming in the AI Era? Using LLMs as a Teachable Agent for Debugging
+AB  - Large Language Models (LLMs) now excel at generative skills and can createcontent at impeccable speeds. However, they are imperfect and still makevarious mistakes. In a Computer Science education context, as these models arewidely recognized as "AI pair programmers," it becomes increasingly importantto train students on evaluating and debugging the LLM-generated code. In thiswork, we introduce HypoCompass, a novel system to facilitate deliberatepractice on debugging, where human novices play the role of Teaching Assistantsand help LLM-powered teachable agents debug code. We enable effective taskdelegation between students and LLMs in this learning-by-teaching environment:students focus on hypothesizing the cause of code errors, while adjacent skillslike code completion are offloaded to LLM-agents. Our evaluations demonstratethat HypoCompass generates high-quality training materials (e.g., bugs andfixes), outperforming human counterparts fourfold in efficiency, andsignificantly improves student performance on debugging by 12% in thepre-to-post test.
+AU  - Quianou Ma, Hua Shen, Kenneth Koedinger, Sherry Tongshuang Wu
+PY  - 2023
+JO  - AIED 2024, LNAI 14829, pp. 1-16
+DO  - 10.48550/arXiv.2310.05292
+ER  - 
+
+TY  - JOUR
+TI  - CodeTailor: LLM-Powered Personalized Parsons Puzzles for Engaging Support While Learning Programming
+AB  - Learning to program can be challenging, and providing high-quality and timelysupport at scale is hard. Generative AI and its products, like ChatGPT, cancreate a solution for most intro-level programming problems. However, studentsmight use these tools to just generate code for them, resulting in reducedengagement and limited learning. In this paper, we present CodeTailor, a systemthat leverages a large language model (LLM) to provide personalized help tostudents while still encouraging cognitive engagement. CodeTailor provides apersonalized Parsons puzzle to support struggling students. In a Parsonspuzzle, students place mixed-up code blocks in the correct order to solve aproblem. A technical evaluation with previous incorrect student code snippetsdemonstrated that CodeTailor could deliver high-quality (correct, personalized,and concise) Parsons puzzles based on their incorrect code. We conducted awithin-subjects study with 18 novice programmers. Participants perceivedCodeTailor as more engaging than just receiving an LLM-generated solution (thebaseline condition). In addition, participants applied more supported elementsfrom the scaffolded practice to the posttest when using CodeTailor thanbaseline. Overall, most participants preferred using CodeTailor versus justreceiving the LLM-generated code for learning. Qualitative observations andinterviews also provided evidence for the benefits of CodeTailor, includingthinking more about solution construction, fostering continuity in learning,promoting reflection, and boosting confidence. We suggest future design ideasto facilitate active learning opportunities with generative AI techniques.
+AU  - Hou, X., Wu, Z., Wang, X., & Ericson, B. J.
+PY  - 2024
+JO  - arXiv
+DO  - 10.48550/arXiv.2401.12125
+ER  - 
+
+TY  - JOUR
+TI  - KoroT-3E: A Personalized Musical Mnemonics Tool for Enhancing Memory Retention of Complex Computer Science Concepts
+AB  - As the demand for computer science (CS) skills grows, mastering foundationalconcepts is crucial yet challenging for novice learners. To address thischallenge, we present KoroT-3E, an AI-based system that creates personalizedmusical mnemonics to enhance both memory retention and understanding ofconcepts in CS. KoroT-3E enables users to transform complex concepts intomemorable lyrics and compose melodies that suit their musical preferences. Weconducted semi-structured interviews (n=12) to investigate why novice learnersfind it challenging to memorize and understand CS concepts. The findings,combined with constructivist learning theory, established our initial design,which was then refined following consultations with CS education experts. Anempirical experiment(n=36) showed that those using KoroT-3E (n=18)significantly outperformed the control group (n=18), with improved memoryefficiency, increased motivation, and a positive learning experience. Thesefindings demonstrate the effectiveness of integrating multimodal generative AIinto CS education to create personalized and interactive learning experiences.
+AU  - Yuan, X., Wang, J., Hu, S., Cheung, A., & Lu, Z.
+PY  - 2024
+JO  - arXiv
+DO  - 10.48550/arXiv.2409.10446
+ER  - 
+
+TY  - JOUR
+TI  - DBox: Scaffolding Algorithmic Programming Learning through Learner-LLM Co-Decomposition
+AB  - Decomposition is a fundamental skill in algorithmic programming, requiringlearners to break down complex problems into smaller, manageable parts.However, current self-study methods, such as browsing reference solutions orusing LLM assistants, often provide excessive or generic assistance thatmisaligns with learners' decomposition strategies, hindering independentproblem-solving and critical thinking. To address this, we introduceDecomposition Box (DBox), an interactive LLM-based system that scaffolds andadapts to learners' personalized construction of a step tree through a"learner-LLM co-decomposition" approach, providing tailored support at anappropriate level. A within-subjects study (N=24) found that compared to thebaseline, DBox significantly improved learning gains, cognitive engagement, andcritical thinking. Learners also reported a stronger sense of achievement andfound the assistance appropriate and helpful for learning. Additionally, weexamined DBox's impact on cognitive load, identified usage patterns, andanalyzed learners' strategies for managing system errors. We conclude withdesign implications for future AI-powered tools to better support algorithmicprogramming education.
+AU  - Ma, S., Wang, J., Zhang, Y., Ma, X., & Wang, A. Y.
+PY  - 2025
+JO  - arXiv
+DO  - 10.48550/arXiv.2502.19133
+ER  - 
+
+TY  - JOUR
+TI  - The StudyChat Dataset: Student Dialogues With ChatGPT in an Artificial Intelligence Course
+AB  - The widespread availability of large language models (LLMs), such as ChatGPT,has significantly impacted education, raising both opportunities andchallenges. Students can frequently interact with LLM-powered, interactivelearning tools, but their usage patterns need to be monitored and understood.We introduce StudyChat, a publicly available dataset capturing real-worldstudent interactions with an LLM-powered tutoring chatbot in a semester-long,university-level artificial intelligence (AI) course. We deploy a webapplication that replicates ChatGPTs core functionalities, and use it to logstudent interactions with the LLM while working on programming assignments. Wecollect 16,851 interactions, which we annotate using a dialogue act labelingschema inspired by observed interaction patterns and prior research. We analyzethese interactions, highlight usage trends, and analyze how specific studentbehavior correlates with their course outcome. We find that students who promptLLMs for conceptual understanding and coding help tend to perform better onassignments and exams. Moreover, students who use LLMs to write reports andcircumvent assignment learning objectives have lower outcomes on exams thanothers. StudyChat serves as a shared resource to facilitate further research onthe evolving role of LLMs in education.
+AU  - McNichols, H., & Lan, A.
+PY  - 2025
+JO  - arXiv
+DO  - 10.48550/arXiv.2503.07928
+ER  - 
+
+TY  - JOUR
+TI  - ChatGPT in Computer Science Curriculum Assessment: An analysis of Its Successes and Shortcomings
+AB  - The application of Artificial intelligence for teaching and learning in the academic sphere is a trending subject of interest in computing education. ChatGPT, as an AI-based tool, provides various advantages, such as heightened student involvement, cooperation, accessibility, and availability. This paper addresses the prospects and obstacles associated with utilizing ChatGPT as a tool for learning and assessment in undergraduate Computer Science curriculum in particular to teaching and learning fundamental programming courses. Students having completed the course work for a Data Structures and Algorithms (a sophomore-level course) participated in this study. Two groups of students were given programming challenges to solve within a short period of time. The control group (group A) had access to textbooks and notes of programming courses, however, no Internet access was provided. Group B students were given access to ChatGPT and were encouraged to use it to help solve the programming challenges. The challenge was conducted in a computer lab environment using Programming Contest Control (PC2) environment which is widely used in ACM International Collegiate Programming Contest (ICPC). Each team of students addresses the problem by writing executable code that satisfies a certain number of test cases. Student teams were scored based on their performance in terms of the number of successfully passed test cases. Results show that students using ChatGPT had an advantage in terms of earned scores, however, there were inconsistencies and inaccuracies in the submitted code consequently affecting the overall performance. After a thorough analysis, the paper's findings indicate that incorporating AI in higher education brings about various opportunities and challenges. Nonetheless, universities can efficiently manage these apprehensions by adopting a proactive and ethical stance toward the implementation of such tools.
+AU  - Qureshi, Basit
+PY  - 2023
+JO  - 2023 9th International Conference on e-Society e-Learning and e-Technologies
+DO  - 10.1145/3613944.3613946
+ER  - 
+
+TY  - JOUR
+TI  - Feasibility Study of Augmenting Teaching Assistants with AI for CS1 Programming Feedback
+AU  - Ahmed, Umair Z.
+AU  - Sahai, Shubham
+AU  - Leong, Ben
+AU  - Karkare, Amey
+PY  - 2025
+JO  - Proceedings of the 56th ACM Technical Symposium on Computer Science Education V. 1
+DO  - 10.1145/3641554.3701972
+ER  - 
+
+TY  - JOUR
+TI  - Explicitly Introducing ChatGPT into First-year Programming Practice: Challenges and Impact
+AB  - ChatGPT has recently emerged to aid in computer programming education due to its cutting-edge functionality of generating program code, debugging, etc. This research firstly focused on what the ethical considerations and solutions are for the first-year IT students who use ChatGPT to write computer programs in an integrated assignment. And then it turned to investigate what impact ChatGPT has on the programming competencies and learning outcomes of students compared to those who do not use ChatGPT. To ensure students use ChatGPT ethically, guidance was provided together with a declaration form of ethically using ChatGPT in each phase of the assignment. Next, we collected and analyzed a survey and their declaration from students and compared student effort, time spent, and performance outcomes from those who were using and without using ChatGPT. Based on the findings, we concluded that although ChatGPT provides an opportunity to the first-year students to learn programming in the way of analysis, synthesis, and evaluation, many students still prefer the conventional way of learning programming in terms of comprehension and application. We argued that since our students in the programming course are always from different academic background levels, we would continue to use both ChatGPT and conventional eLearning resources to meet different learning requirements.
+AU  - Hu, Minjie
+AU  - Assadi, Tony
+AU  - Mahroeian, Hamid
+PY  - 2023
+JO  - 2023 IEEE International Conference on Teaching, Assessment and Learning for Engineering (TALE)
+DO  - 10.1109/tale56641.2023.10398297
+ER  - 
+
+TY  - JOUR
+TI  - Does ChatGPT Help With Introductory Programming?An Experiment of Students Using ChatGPT in CS1
+AB  - Generative AI, notably ChatGPT, has garnered attention in computer science education. This paper presents a controlled experiment that explores ChatGPT's role in CS1 in a classroom setting. Specifically, we aim to investigate the impact of ChatGPT on student learning outcomes and their behaviors when working on programming assignments. Participants were tasked with creating a UML diagram and subsequently implementing its design through programming, followed by a closed-book post-evaluation and a post-survey. All the participants were required to screen-record the whole process. In total, 56 participants were recruited, with 48 successful screen recordings. Participants in the Experimental Group can access ChatGPT 3.5 and other online resources, such as Google and Stack Overflow when creating the UML diagram and programming; however, participants in the Control Group can access all online resources except for ChatGPT (i.e., the only design variable is the access to ChatGPT). Finally, we measured and analyzed participants' learning outcomes through their UML diagram, programming, and post-evaluation scores. We also analyzed the time participants took to complete the tasks and their interactions with ChatGPT and other resources from the screen recordings. After finishing the tasks, student participants also provided their perceptions of using ChatGPT in CS1 through a post-survey.
+AU  - Xue, Yuankai
+AU  - Chen, Hanlin
+AU  - Bai, Gina R.
+AU  - Tairas, Robert
+AU  - Huang, Yu
+PY  - 2024
+JO  - Proceedings of the 46th International Conference on Software Engineering: Software Engineering Education and Training
+DO  - 10.1145/3639474.3640076
+ER  - 
+
+TY  - JOUR
+TI  - Would ChatGPT-facilitated programming mode impact college students' programming behaviors, performances, and perceptions? An empirical study
+AB  - <jats:title>Abstract</jats:title><jats:p>ChatGPT, an AI-based chatbot with automatic code generation abilities, has shown its promise in improving the quality of programming education by providing learners with opportunities to better understand the principles of programming. However, limited empirical studies have explored the impact of ChatGPT on learnersâ€™ programming processes. This study employed a quasi-experimental design to explore the possible impact of ChatGPT-facilitated programming mode on college studentsâ€™ programming behaviors, performances, and perceptions. 82 college students were randomly divided into two classes. One class employed ChatGPT-facilitated programming (CFP) practice and the other class utilized self-directed programming (SDP) mode. Mixed methods were utilized to collect multidimensional data. Data analysis uncovered some intriguing results. Firstly, students in the CFP mode had more frequent behaviors of debugging and receiving error messages, as well as pasting console messages on the website and reading feedback. At the same time, students in the CFP mode had more frequent behaviors of copying and pasting codes from ChatGPT and debugging, as well as pasting codes to ChatGPT and reading feedback from ChatGPT. Secondly, CFP practice would improve college studentsâ€™ programming performance, while the results indicated that there was no statistically significant difference between the students in CFP mode and the SDP mode. Thirdly, student interviews revealed three highly concerned themes from students' user experience about ChatGPT: the services offered by ChatGPT, the stages of ChatGPT usage, and experience with ChatGPT. Finally, college studentsâ€™ perceptions toward ChatGPT significantly changed after CFP practice, including its perceived usefulness, perceived ease of use, and intention to use. Based on these findings, the study proposes implications for future instructional design and the development of AI-powered tools like ChatGPT.</jats:p>
+AU  - Sun, Dan
+AU  - Boudouaia, Azzeddine
+AU  - Zhu, Chengcong
+AU  - Li, Yan
+PY  - 2024
+JO  - International Journal of Educational Technology in Higher Education
+DO  - 10.1186/s41239-024-00446-5
+ER  - 
+
+TY  - JOUR
+TI  - The effect of generative artificial intelligence (AI)-based tool use on students' computational thinking skills, programming self-efficacy and motivation
+AB  - ChatGPT (generative pre-trained transformer) is one of the artificial intelligence (AI) technologies that have started to be used in programming education. However, the effect of using ChatGPT in programming education on learning processes and outcomes is not yet known. This study investigated the effect of programming education using the ChatGPT on students' computational thinking skills, programming self-efficacy, and motivation toward the lesson. The research was conducted on 45 undergraduate students who took a university-level programming course. The research was carried out according to the experimental design with the pretest-posttest control group. Students were randomly divided into experimental (n = 21) and control (n = 24) groups. While the experimental group students benefited from the ChatGPT during the weekly programming practices, the control group students did not use this tool. Research data were obtained through the computational thinking scale, computer programming self-efficacy scale, and learning motivation in computer programming courses scale. Research findings revealed that the experimental group students' computational thinking skills, programming self-efficacy, and motivation for the lesson were significantly higher than the control group students. In line with this result, it can be said that it may be useful to benefit from AI technologies such as ChatGPT in programming trainings. The research findings, it was emphasized how the most effective use of AI support in the lessons could be made, and various suggestions were made for researchers and educators in this regard.
+AU  - Yilmaz, Ramazan
+AU  - Karaoglan Yilmaz, Fatma Gizem
+PY  - 2023
+JO  - Computers and Education: Artificial Intelligence
+DO  - 10.1016/j.caeai.2023.100147
+ER  - 
+
+TY  - JOUR
+TI  - Does ChatGPT Help Novice Programmers Write Better Code? Results From Static Code Analysis
+AU  - Haindl, Philipp
+AU  - Weinberger, Gerald
+PY  - 2024
+JO  - IEEE Access
+DO  - 10.1109/access.2024.3445432
+ER  - 
+
+TY  - JOUR
+TI  - Patterns of Student Help-Seeking When Using a Large Language Model-Powered Programming Assistant
+AB  - Providing personalized assistance at scale is a long-standing challenge for computing educators, but a new generation of tools powered by large language models (LLMs) offers immense promise. Such tools can, in theory, provide on-demand help in large class settings and be configured with appropriate guardrails to prevent misuse and mitigate common concerns around learner over-reliance. However, the deployment of LLM-powered tools in authentic classroom settings is still rare, and very little is currently known about how students will use them in practice and what type of help they will seek. To address this, we examine students' use of an innovative LLM-powered tool that provides on-demand programming assistance without revealing solutions directly. We deployed the tool for 12 weeks in an introductory computer and data science course (n = 52), collecting more than 2,500 queries submitted by students throughout the term. We manually categorized all student queries based on the type of assistance sought, and we automatically analyzed several additional query characteristics. We found that most queries requested immediate help with programming assignments, whereas fewer requests asked for help on related concepts or for deepening conceptual understanding. Furthermore, students often provided minimal information to the tool, suggesting this is an area in which targeted instruction would be beneficial. We also found that students who achieved more success in the course tended to have used the tool more frequently overall. Lessons from this research can be leveraged by programming educators and institutions who plan to augment their teaching with emerging LLM-powered tools.
+AU  - Sheese, Brad
+AU  - Liffiton, Mark
+AU  - Savelka, Jaromir
+AU  - Denny, Paul
+PY  - 2024
+JO  - Proceedings of the 26th Australasian Computing Education Conference
+DO  - 10.1145/3636243.3636249
+ER  - 
